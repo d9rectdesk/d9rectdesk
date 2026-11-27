@@ -38,7 +38,7 @@ and built by me.
 > the next version {{featured.next}} — is featured right below.
 
 *The fix count is exact, from GitHub's own totals on
-{{estate_counted_date}}: {{issues_closed}} issues closed as completed plus {{prs_merged}} pull
+{{fix_count_date}}: {{issues_closed}} issues closed as completed plus {{prs_merged}} pull
 requests merged across this account — every one a fault
 found, a fix shipped through review, or a work item closed
 out. Nothing estimated, nothing rounded. Behind it stands a
