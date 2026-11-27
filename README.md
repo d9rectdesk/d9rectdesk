@@ -14,7 +14,7 @@ and built by me.
 [![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
 [![Repositories](https://img.shields.io/badge/Repositories-166_Total-0197A6?labelColor=102331)](#the-whole-estate)
 [![Saves](https://img.shields.io/badge/Saves-9716_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
-[![Independence](https://img.shields.io/badge/Independence-58_Of_100-76FF03?labelColor=102331)](#ra)
+[![Independence](https://img.shields.io/badge/Independence-67_Of_100-76FF03?labelColor=102331)](#ra)
 
 ---
 
@@ -22,7 +22,7 @@ and built by me.
 > that lives on my own computer, writes and runs its own
 > programs, and does its work with no cloud in the loop. It is
 > two places: **Ra.APK** on my phone, and **Ra.EXE**
-> on my laptop. **Ra independence: 58% — 58 of 100
+> on my laptop. **Ra independence: 67% — 67 of 100
 > hard steps proven, the rest in open work.**
 > **Problems found and fixed: 91.** Sponsorship funds the programming — the tiers
 > are under [Sponsor](#sponsor), below.
@@ -34,8 +34,8 @@ and built by me.
 > [The whole estate](#the-whole-estate), below.
 >
 > **Featured project: the 3D Model Editor** — my open-source
-> model editor and rigging tool, at Version 21 with
-> Version 22 in build — is featured right below.
+> model editor and rigging tool, at Version 22 with
+> the next version in build — is featured right below.
 
 *The fix count is exact, from GitHub's own totals on
 November 17, 2026: 69 issues closed as completed plus 22 pull
@@ -47,6 +47,16 @@ written fault register: 89 faults logged since October 21,
 
 ---
 
+## Status — November 27, 2026
+
+- **Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.
+- **The DirectDesk website's current build stands ready** — a full responsive pass, proven on phone, tablet, and desktop widths; the site itself is live at directdesk.net. DirectDesk's goal: ten clients at $299 a month.
+- **The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; when the laptop is next on, they are pulled in at highest priority with automatic rollback if any check cannot pass.
+- **The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.
+- The laptop that runs Ra is powered off today; the staged updates apply when it returns.
+
+---
+
 ## Featured project: the 3D Model Editor
 
 ![3D Model Editor](https://img.shields.io/badge/3D_Model_Editor-Featured_Project-0197A6?labelColor=102331)
@@ -55,7 +65,7 @@ written fault register: 89 faults logged since October 21,
 
 The Model Editor is open source under the MIT License — anyone may use, copy, modify, and share it, including for commercial purposes, as long as the copyright notice stays with it.
 
-**Version 21 shipped on November 16, 2026** and stands as the current sealed release. **Version 22 is in build now** — its current build file stands in the repository beside Version 21, and it will replace Version 21 when it is sealed. The project holds 208 saves so far, last active November 17, 2026.
+**Version 22 shipped in November 2026** and stands as the current sealed release. **The next version is in build now** — it carries the editor's AI-drive work: the same document, selection, and feature tree driven by hand or by the assistant, every change in one undo stack. The project holds 208 saves so far, last active November 24, 2026.
 
 ---
 
