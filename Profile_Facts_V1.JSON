@@ -2,19 +2,20 @@
   "version": 1,
   "independence_count": 67,
   "independence_of": 100,
-  "estate_counted_date": "November 17, 2026",
+  "estate_counted_date": "November 27, 2026",
+  "fix_count_date": "November 17, 2026",
   "repositories_total": 166,
   "repositories_public": 4,
   "repositories_private": 162,
   "own_projects": 164,
-  "saves_total": 9716,
+  "saves_total": 9895,
   "issues_closed": 69,
   "prs_merged": 22,
   "problems_fixed": 91,
   "faults_logged": 89,
   "faults_since_date": "October 21, 2026",
-  "issues_open": 291,
-  "account_commits_total": 22334,
+  "issues_open": 305,
+  "account_commits_total": 22513,
   "goal": "ten clients at $299 a month",
   "status_date": "November 27, 2026",
   "status_bullets": [
@@ -791,8 +792,8 @@
           "color": "00E5FF",
           "description": "Watcher that proves a seat server starts on demand with no server terminal window (the laptop 100 item 25).",
           "visibility": "Private",
-          "saves": 1,
-          "last_active": "November 10, 2026"
+          "saves": 3,
+          "last_active": "November 19, 2026"
         }
       ]
     },
@@ -806,8 +807,8 @@
           "color": "FF2A2A",
           "description": "My crew's one living memory: a single private store every seat reads and writes.",
           "visibility": "Private",
-          "saves": 97,
-          "last_active": "November 16, 2026"
+          "saves": 225,
+          "last_active": "November 21, 2026"
         },
         {
           "repo": "Persona_Memory",
@@ -881,7 +882,7 @@
           "color": "FF2A2A",
           "description": "This public profile page, its self-updating board, and its sponsor setup.",
           "visibility": "Public",
-          "saves": 94,
+          "saves": 99,
           "last_active": "November 27, 2026"
         },
         {
@@ -1187,7 +1188,7 @@
           "description": "System Logger Version 1 - frozen installed build (estate tool).",
           "visibility": "Private",
           "saves": 6,
-          "last_active": "October 21, 2026"
+          "last_active": "October 22, 2026"
         },
         {
           "repo": "Text_Layer",
@@ -1237,7 +1238,7 @@
           "description": "System Logger Version 2 - full diagnostics + brains feed (estate tool).",
           "visibility": "Private",
           "saves": 5,
-          "last_active": "October 21, 2026"
+          "last_active": "October 22, 2026"
         },
         {
           "repo": "Window_Keeper",
@@ -1296,8 +1297,8 @@
           "color": "FFEA00",
           "description": "Scans open-source project code for working solutions to the estate's standing problems and digests where each mechanism lives.",
           "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 16, 2026"
+          "saves": 6,
+          "last_active": "November 23, 2026"
         },
         {
           "repo": "Web_Pet",
@@ -1721,5 +1722,63 @@
         }
       ]
     }
-  ]
+  ],
+  "board": {
+    "org": "DirectDesk",
+    "tagline": "One programmer, an AI crew of his own making, and the tools they build together",
+    "step": "The independence work",
+    "step_name": "In progress",
+    "website": "directdesk.net",
+    "lines": [
+      {
+        "name": "Ra - the local AI crew",
+        "blurb": "A standing team of AI agents on one local machine, writing its own programs.",
+        "status": "Live and running",
+        "pct": null
+      },
+      {
+        "name": "Ra - Android companion",
+        "blurb": "The crew's phone companion: talk to the team from anywhere.",
+        "status": "New version in build",
+        "pct": null
+      },
+      {
+        "name": "DirectDesk Tools",
+        "blurb": "A fleet of single-purpose tools, built and maintained by the crew.",
+        "status": "Tool layer live",
+        "pct": null
+      },
+      {
+        "estate": true,
+        "name": "The whole estate",
+        "pct": null
+      }
+    ],
+    "crew": [
+      {
+        "name": "Duke",
+        "color": "#FF2A2A"
+      },
+      {
+        "name": "Sarah",
+        "color": "#FFEA00"
+      },
+      {
+        "name": "Ethan",
+        "color": "#00E5FF"
+      },
+      {
+        "name": "Kevin",
+        "color": "#76FF03"
+      },
+      {
+        "name": "Maya",
+        "color": "#FF9F1C"
+      },
+      {
+        "name": "Iris",
+        "color": "#C77DFF"
+      }
+    ]
+  }
 }
