@@ -1,8 +1,8 @@
 {
  "org": "DirectDesk",
  "tagline": "One programmer, an AI crew of his own making, and the tools they build together",
- "independence_pct": 58,
- "independence_label": "58 of 100 steps proven",
+ "independence_pct": 67,
+ "independence_label": "67 of 100 steps proven",
  "step": "The independence work",
  "step_name": "In progress",
  "website": "directdesk.net",
@@ -27,8 +27,8 @@
   },
   {
    "name": "The whole estate",
-   "blurb": "160 repositories, public and private - 9,355 saves on my own projects.",
-   "status": "Counted Nov 10, 2026",
+   "blurb": "166 repositories, public and private - 9,895 saves on my own projects.",
+   "status": "Counted Nov 27, 2026",
    "pct": null
   }
  ],
