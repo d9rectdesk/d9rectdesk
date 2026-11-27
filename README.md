@@ -13,7 +13,7 @@ and built by me.
 [![Sponsors](https://img.shields.io/badge/Sponsors-Support_The_Programming-ea4aaa?logo=githubsponsors)](#sponsor)
 [![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
 [![Repositories](https://img.shields.io/badge/Repositories-166_Total-0197A6?labelColor=102331)](#the-whole-estate)
-[![Saves](https://img.shields.io/badge/Saves-9895_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
+[![Saves](https://img.shields.io/badge/Saves-9899_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
 [![Independence](https://img.shields.io/badge/Independence-67_Of_100-76FF03?labelColor=102331)](#ra)
 
 ---
@@ -29,7 +29,7 @@ and built by me.
 >
 > Behind this page stands the whole estate, counted on
 > November 27, 2026: **166 repositories — 4 public and 162
-> private — and 9,895 saves (commits) across my own 164
+> private — and 9,899 saves (commits) across my own 164
 > projects.** Every project is listed under
 > [The whole estate](#the-whole-estate), below.
 >
@@ -144,33 +144,63 @@ This page stays pointed at the programming, because that is what sponsorship fun
 Ra is my AI system: six AI people on one local machine,
 running local models, working as a crew.
 
-- ![Duke - Manager](https://img.shields.io/badge/Duke-Manager-FF2A2A?labelColor=102331) ![Muse Wonder](https://img.shields.io/badge/Muse_Wonder-FF2A2A?labelColor=102331)
-  **Duke.** The manager. Size: 2T in Memory.
+Each seat answers through three sizes of model: the largest
+runs alone, with everything else set aside for it; the middle
+size loads beside one other model; and the smallest size is
+the one where all of them load at once, together.
+
+- ![Duke - Manager](https://img.shields.io/badge/Duke-Manager-FF2A2A?labelColor=102331)
+  **Duke.** The manager.
   He plans the work, hands it to the right seat, and checks
   every result himself before it counts.
-- ![Sarah - Programmer](https://img.shields.io/badge/Sarah-Programmer-FFEA00?labelColor=102331) ![Qwen2.5-Coder-14B](https://img.shields.io/badge/Qwen2.5--Coder--14B-FFEA00?labelColor=102331)
-  **Sarah.** The programmer. Size: 9.0 GB in memory.
+  His models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-FF2A2A?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — called in only when a task needs it.
+  - ![Qwen3-4B-Thinking-2507](https://img.shields.io/badge/Qwen3--4B--Thinking--2507-FF2A2A?labelColor=102331) **Qwen3-4B-Thinking-2507** — 2.5 GB — all load together — his everyday model — the small one he answers with first, loaded beside the other models.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-FF2A2A?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung — his fallback.
+  He can also respond through Muse Wonder in the cloud — one of the models he answers with, never his standing model, and never loaded on the machine.
+- ![Sarah - Programmer](https://img.shields.io/badge/Sarah-Programmer-FFEA00?labelColor=102331)
+  **Sarah.** The programmer.
   She writes the final code the crew ships, and signs it —
   her keyed signature rides on her work, so anything she has
   sealed is provably hers and untouched.
-- ![Ethan - Hacker](https://img.shields.io/badge/Ethan-Hacker-00E5FF?labelColor=102331) ![Qwen2.5-Coder-14B](https://img.shields.io/badge/Qwen2.5--Coder--14B-00E5FF?labelColor=102331)
-  **Ethan.** The hacker. Size: 9.0 GB in memory.
+  Her models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-FFEA00?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — she starts with it on a specific ask, and it makes the second pass over her code.
+  - ![Qwen2.5-Coder-14B Abliterated](https://img.shields.io/badge/Qwen2.5--Coder--14B_Abliterated-FFEA00?labelColor=102331) **Qwen2.5-Coder-14B Abliterated** — 9.0 GB — loads with one other model — her standing seat model — the first pass on code.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-FFEA00?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung every seat starts from.
+- ![Ethan - Hacker](https://img.shields.io/badge/Ethan-Hacker-00E5FF?labelColor=102331)
+  **Ethan.** The hacker.
   He breaks things on purpose, before the world gets the
   chance — if he says a weakness is real, he has already
   proved it, and drafted the first fix.
-- ![Kevin - Operator](https://img.shields.io/badge/Kevin-Operator-76FF03?labelColor=102331) ![Huihui Qwen3-4B-Instruct-2507](https://img.shields.io/badge/Huihui_Qwen3--4B--Instruct--2507-76FF03?labelColor=102331)
-  **Kevin.** The operator. Size: 2.5 GB in memory.
+  His models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-00E5FF?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — he starts with it on a specific ask, and it makes the second pass over his work.
+  - ![Qwen2.5-Coder-14B Abliterated](https://img.shields.io/badge/Qwen2.5--Coder--14B_Abliterated-00E5FF?labelColor=102331) **Qwen2.5-Coder-14B Abliterated** — 9.0 GB — loads with one other model — his standing seat model, served through Sarah's server.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-00E5FF?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung every seat starts from.
+- ![Kevin - Operator](https://img.shields.io/badge/Kevin-Operator-76FF03?labelColor=102331)
+  **Kevin.** The operator.
   He watches every program on the machine, restarts what
   falls, and holds the blueprint the whole estate can be
   rebuilt from.
-- ![Maya - Receptionist](https://img.shields.io/badge/Maya-Receptionist-FF9F1C?labelColor=102331) ![Huihui Qwen3-4B-Instruct-2507](https://img.shields.io/badge/Huihui_Qwen3--4B--Instruct--2507-FF9F1C?labelColor=102331)
-  **Maya.** The receptionist. Size: 2.5 GB in memory.
+  His models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-76FF03?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — his escalation rung, called in when a task needs it.
+  - ![Huihui Qwen3-4B Abliterated](https://img.shields.io/badge/Huihui_Qwen3--4B_Abliterated-76FF03?labelColor=102331) **Huihui Qwen3-4B Abliterated** — 2.5 GB — loads with one other model — his standing seat model — one server of the pair, shared with Maya.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-76FF03?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung every seat starts from.
+- ![Maya - Receptionist](https://img.shields.io/badge/Maya-Receptionist-FF9F1C?labelColor=102331)
+  **Maya.** The receptionist.
   The media lead. Voice, pictures, and video are hers —
   every rendering runs under her hand.
-- ![Iris - Observer](https://img.shields.io/badge/Iris-Observer-C77DFF?labelColor=102331) ![Qwen2.5-VL-7B-Instruct](https://img.shields.io/badge/Qwen2.5--VL--7B--Instruct-C77DFF?labelColor=102331)
-  **Iris.** The observer. Size: 4.68 GB plus 0.85 GB projector file in memory.
+  Her models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-FF9F1C?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — her escalation rung, called in when a task needs it.
+  - ![Huihui Qwen3-4B Abliterated](https://img.shields.io/badge/Huihui_Qwen3--4B_Abliterated-FF9F1C?labelColor=102331) **Huihui Qwen3-4B Abliterated** — 2.5 GB — loads with one other model — her standing seat model — her server is one of the pair, shared with Kevin.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-FF9F1C?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung every seat starts from.
+- ![Iris - Observer](https://img.shields.io/badge/Iris-Observer-C77DFF?labelColor=102331)
+  **Iris.** The observer.
   She watches the screen through a vision model and reports
   exactly what she sees — if she did not see it, she says so.
+  Her models, largest first:
+  - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-C77DFF?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — her escalation rung, called in when a task needs it.
+  - ![Qwen2.5-VL-7B-Instruct](https://img.shields.io/badge/Qwen2.5--VL--7B--Instruct-C77DFF?labelColor=102331) **Qwen2.5-VL-7B-Instruct** — 4.68 GB plus 0.85 GB projector file — loads with one other model — her vision model, loaded for a task while part of the standing set parks.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-C77DFF?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung every seat starts from.
 
 The crew shares one living memory, works from a single job
 queue, and writes its own programs under the same review gate
@@ -210,17 +240,17 @@ because the work is the boast, public or not:
 
 - ![Repositories](https://img.shields.io/badge/Repositories-166-0197A6?labelColor=102331)
   **166 repositories** — 4 public, 162 private.
-- ![Saves](https://img.shields.io/badge/Saves-9895-2E9E4F?labelColor=102331)
-  **9,895 saves** — commits across my own 164 projects.
+- ![Saves](https://img.shields.io/badge/Saves-9899-2E9E4F?labelColor=102331)
+  **9,899 saves** — commits across my own 164 projects.
 - ![Issues closed](https://img.shields.io/badge/Issues_Closed-69-FF9F1C?labelColor=102331)
   **69 issues closed**, and
   ![Pull requests merged](https://img.shields.io/badge/Pull_Requests_Merged-22-C77DFF?labelColor=102331)
   **22 pull requests merged** — the found-and-fixed record.
 - **305 issues stand open** in active work.
 - Counted together with the two public forks below, the
-  account holds 22,513 commits; the forks carry their
+  account holds 22,517 commits; the forks carry their
   upstream projects' histories, so my own number is the
-  9,895 above.
+  9,899 above.
 
 Every project, one line each — what it is, and what it does:
 
@@ -321,7 +351,7 @@ Every project, one line each — what it is, and what it does:
 ![DirectDesk business](https://img.shields.io/badge/DirectDesk_business-102331?labelColor=102331)
 
 - [![DirectDesk_Tools](https://img.shields.io/badge/DirectDesk__Tools-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Tools) — $\color{#FF2A2A}\text{The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from. · Private · 2,493 saves · last active November 27, 2026}$
-- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 99 saves · last active November 27, 2026}$
+- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 103 saves · last active November 27, 2026}$
 - [![Webchat_V2](https://img.shields.io/badge/Webchat__V2-FF2A2A)](https://github.com/d9rectdesk/Webchat_V2) — $\color{#FF2A2A}\text{website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen). · Private · 45 saves · last active October 15, 2026}$
 - [![directdesk-voice](https://img.shields.io/badge/directdesk--voice-FF2A2A)](https://github.com/d9rectdesk/directdesk-voice) — $\color{#FF2A2A}\text{DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use). · Private · 32 saves · last active October 8, 2026}$
 - [![Webchat_V3](https://img.shields.io/badge/Webchat__V3-FF2A2A)](https://github.com/d9rectdesk/Webchat_V3) — $\color{#FF2A2A}\text{clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble. · Private · 29 saves · last active October 15, 2026}$
