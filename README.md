@@ -13,7 +13,7 @@ and built by me.
 [![Sponsors](https://img.shields.io/badge/Sponsors-Support_The_Programming-ea4aaa?logo=githubsponsors)](#sponsor)
 [![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
 [![Repositories](https://img.shields.io/badge/Repositories-166_Total-0197A6?labelColor=102331)](#the-whole-estate)
-[![Saves](https://img.shields.io/badge/Saves-9716_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
+[![Saves](https://img.shields.io/badge/Saves-9895_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
 [![Independence](https://img.shields.io/badge/Independence-67_Of_100-76FF03?labelColor=102331)](#ra)
 
 ---
@@ -28,8 +28,8 @@ and built by me.
 > are under [Sponsor](#sponsor), below.
 >
 > Behind this page stands the whole estate, counted on
-> November 17, 2026: **166 repositories — 4 public and 162
-> private — and 9,716 saves (commits) across my own 164
+> November 27, 2026: **166 repositories — 4 public and 162
+> private — and 9,895 saves (commits) across my own 164
 > projects.** Every project is listed under
 > [The whole estate](#the-whole-estate), below.
 >
@@ -202,25 +202,25 @@ development. Details when it is ready — not before.*
 
 ## The whole estate
 
-![The whole estate](https://img.shields.io/badge/The_Whole_Estate-Counted_November_17,_2026-0197A6?labelColor=102331)
+![The whole estate](https://img.shields.io/badge/The_Whole_Estate-Counted_November_27,_2026-0197A6?labelColor=102331)
 
 Everything I have built, counted from GitHub's own records
-on November 17, 2026 — the private projects included,
+on November 27, 2026 — the private projects included,
 because the work is the boast, public or not:
 
 - ![Repositories](https://img.shields.io/badge/Repositories-166-0197A6?labelColor=102331)
   **166 repositories** — 4 public, 162 private.
-- ![Saves](https://img.shields.io/badge/Saves-9716-2E9E4F?labelColor=102331)
-  **9,716 saves** — commits across my own 164 projects.
+- ![Saves](https://img.shields.io/badge/Saves-9895-2E9E4F?labelColor=102331)
+  **9,895 saves** — commits across my own 164 projects.
 - ![Issues closed](https://img.shields.io/badge/Issues_Closed-69-FF9F1C?labelColor=102331)
   **69 issues closed**, and
   ![Pull requests merged](https://img.shields.io/badge/Pull_Requests_Merged-22-C77DFF?labelColor=102331)
   **22 pull requests merged** — the found-and-fixed record.
-- **291 issues stand open** in active work.
+- **305 issues stand open** in active work.
 - Counted together with the two public forks below, the
-  account holds 22,334 commits; the forks carry their
+  account holds 22,513 commits; the forks carry their
   upstream projects' histories, so my own number is the
-  9,716 above.
+  9,895 above.
 
 Every project, one line each — what it is, and what it does:
 
@@ -303,13 +303,13 @@ Every project, one line each — what it is, and what it does:
 - [![Xubuntu_Cluster_Node](https://img.shields.io/badge/Xubuntu__Cluster__Node-76FF03)](https://github.com/d9rectdesk/Xubuntu_Cluster_Node) — $\color{#76FF03}\text{Xubuntu Cluster Node - turns an Xubuntu machine into a compute node that takes jobs over the local network. · Private · 3 saves · last active November 27, 2026}$
 - [![Autostart_Reproof](https://img.shields.io/badge/Autostart__Reproof-00E5FF)](https://github.com/d9rectdesk/Autostart_Reproof) — $\color{#00E5FF}\text{Instrument that proves Ra returned by login autostart after a real reboot (the laptop 100 item 19). · Private · 1 save · last active November 10, 2026}$
 - [![Face_Stand_Check](https://img.shields.io/badge/Face__Stand__Check-00E5FF)](https://github.com/d9rectdesk/Face_Stand_Check) — $\color{#00E5FF}\text{Watcher that proves the Beacon reads FACE 1 OF 1 across a full day of status files (the laptop 100 item 26). · Private · 1 save · last active November 10, 2026}$
-- [![Seat_Terminal_Proof](https://img.shields.io/badge/Seat__Terminal__Proof-00E5FF)](https://github.com/d9rectdesk/Seat_Terminal_Proof) — $\color{#00E5FF}\text{Watcher that proves a seat server starts on demand with no server terminal window (the laptop 100 item 25). · Private · 1 save · last active November 10, 2026}$
+- [![Seat_Terminal_Proof](https://img.shields.io/badge/Seat__Terminal__Proof-00E5FF)](https://github.com/d9rectdesk/Seat_Terminal_Proof) — $\color{#00E5FF}\text{Watcher that proves a seat server starts on demand with no server terminal window (the laptop 100 item 25). · Private · 3 saves · last active November 19, 2026}$
 
 ### Memory
 
 ![Memory](https://img.shields.io/badge/Memory-C77DFF?labelColor=102331)
 
-- [![DirectDesk_Offline_Memory](https://img.shields.io/badge/DirectDesk__Offline__Memory-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Offline_Memory) — $\color{#FF2A2A}\text{My crew's one living memory: a single private store every seat reads and writes. · Private · 97 saves · last active November 16, 2026}$
+- [![DirectDesk_Offline_Memory](https://img.shields.io/badge/DirectDesk__Offline__Memory-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Offline_Memory) — $\color{#FF2A2A}\text{My crew's one living memory: a single private store every seat reads and writes. · Private · 225 saves · last active November 21, 2026}$
 - [![Persona_Memory](https://img.shields.io/badge/Persona__Memory-FF2A2A)](https://github.com/d9rectdesk/Persona_Memory) — $\color{#FF2A2A}\text{Persona Memory Version 1 - per-persona memory stores for Duke, Ethan, Maya and Sarah (SQLite FTS5 + sqlite-vec, mem0 write gate). · Private · 17 saves · last active November 10, 2026}$
 - [![Memory_Compiler](https://img.shields.io/badge/Memory__Compiler-FF2A2A)](https://github.com/d9rectdesk/Memory_Compiler) — $\color{#FF2A2A}\text{A tool that packs everything the AI helpers know into tidy bundles they can read and learn from. · Private · 14 saves · last active October 15, 2026}$
 - [![Fetch_Knowledge](https://img.shields.io/badge/Fetch__Knowledge-FF2A2A)](https://github.com/d9rectdesk/Fetch_Knowledge) — $\color{#FF2A2A}\text{The crew's internet reading tool. · Private · 6 saves · last active November 10, 2026}$
@@ -321,7 +321,7 @@ Every project, one line each — what it is, and what it does:
 ![DirectDesk business](https://img.shields.io/badge/DirectDesk_business-102331?labelColor=102331)
 
 - [![DirectDesk_Tools](https://img.shields.io/badge/DirectDesk__Tools-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Tools) — $\color{#FF2A2A}\text{The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from. · Private · 2,493 saves · last active November 27, 2026}$
-- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 94 saves · last active November 27, 2026}$
+- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 99 saves · last active November 27, 2026}$
 - [![Webchat_V2](https://img.shields.io/badge/Webchat__V2-FF2A2A)](https://github.com/d9rectdesk/Webchat_V2) — $\color{#FF2A2A}\text{website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen). · Private · 45 saves · last active October 15, 2026}$
 - [![directdesk-voice](https://img.shields.io/badge/directdesk--voice-FF2A2A)](https://github.com/d9rectdesk/directdesk-voice) — $\color{#FF2A2A}\text{DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use). · Private · 32 saves · last active October 8, 2026}$
 - [![Webchat_V3](https://img.shields.io/badge/Webchat__V3-FF2A2A)](https://github.com/d9rectdesk/Webchat_V3) — $\color{#FF2A2A}\text{clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble. · Private · 29 saves · last active October 15, 2026}$
@@ -356,18 +356,18 @@ Every project, one line each — what it is, and what it does:
 - [![Payload_Builder](https://img.shields.io/badge/Payload__Builder-FFEA00)](https://github.com/d9rectdesk/Payload_Builder) — $\color{#FFEA00}\text{Payload Builder Version 1 - the only sanctioned command assembler for the Drive loop, with result checking. · Private · 6 saves · last active October 22, 2026}$
 - [![Start_Whats_Missing](https://img.shields.io/badge/Start__Whats__Missing-76FF03)](https://github.com/d9rectdesk/Start_Whats_Missing) — $\color{#76FF03}\text{The sweep that keeps the estate complete. · Private · 6 saves · last active November 9, 2026}$
 - [![Sync_Scheduler](https://img.shields.io/badge/Sync__Scheduler-76FF03)](https://github.com/d9rectdesk/Sync_Scheduler) — $\color{#76FF03}\text{Sync Scheduler Version 1 - staged local mover flushing the Drive loop lanes every 5 seconds, commands first. · Private · 6 saves · last active October 22, 2026}$
-- [![System_Logger_V1](https://img.shields.io/badge/System__Logger__V1-76FF03)](https://github.com/d9rectdesk/System_Logger_V1) — $\color{#76FF03}\text{System Logger Version 1 - frozen installed build (estate tool). · Private · 6 saves · last active October 21, 2026}$
+- [![System_Logger_V1](https://img.shields.io/badge/System__Logger__V1-76FF03)](https://github.com/d9rectdesk/System_Logger_V1) — $\color{#76FF03}\text{System Logger Version 1 - frozen installed build (estate tool). · Private · 6 saves · last active October 22, 2026}$
 - [![Text_Layer](https://img.shields.io/badge/Text__Layer-FF9F1C)](https://github.com/d9rectdesk/Text_Layer) — $\color{#FF9F1C}\text{Puts true words and numbers onto pictures. · Private · 6 saves · last active November 10, 2026}$
 - [![Worker_Ladder](https://img.shields.io/badge/Worker__Ladder-00E5FF)](https://github.com/d9rectdesk/Worker_Ladder) — $\color{#00E5FF}\text{A test rig that answers one question: how many small models can work at once? It runs pairs of model servers side by side through simultaneous generation, load/unload… · Private · 6 saves · last active November 10, 2026}$
 - [![Offline_Patch_Kit_V1](https://img.shields.io/badge/Offline__Patch__Kit__V1-FFEA00)](https://github.com/d9rectdesk/Offline_Patch_Kit_V1) — $\color{#FFEA00}\text{Offline Patch Kit Version 1 - review gate and turn machinery for the local crew. · Private · 5 saves · last active November 9, 2026}$
 - [![Source_Auditor](https://img.shields.io/badge/Source__Auditor-00E5FF)](https://github.com/d9rectdesk/Source_Auditor) — $\color{#00E5FF}\text{Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered. · Private · 5 saves · last active November 9, 2026}$
-- [![System_Logger_V2](https://img.shields.io/badge/System__Logger__V2-76FF03)](https://github.com/d9rectdesk/System_Logger_V2) — $\color{#76FF03}\text{System Logger Version 2 - full diagnostics + brains feed (estate tool). · Private · 5 saves · last active October 21, 2026}$
+- [![System_Logger_V2](https://img.shields.io/badge/System__Logger__V2-76FF03)](https://github.com/d9rectdesk/System_Logger_V2) — $\color{#76FF03}\text{System Logger Version 2 - full diagnostics + brains feed (estate tool). · Private · 5 saves · last active October 22, 2026}$
 - [![Window_Keeper](https://img.shields.io/badge/Window__Keeper-76FF03)](https://github.com/d9rectdesk/Window_Keeper) — $\color{#76FF03}\text{Keeps the estate's relaunch windows alive: the keeper censuses the five windows every 30 seconds and revives any that died on their own. · Private · 5 saves · last active November 4, 2026}$
 - [![Conversation_Organizer](https://img.shields.io/badge/Conversation__Organizer-FF2A2A)](https://github.com/d9rectdesk/Conversation_Organizer) — $\color{#FF2A2A}\text{Runs the crew's conversation cycles. · Private · 4 saves · last active November 10, 2026}$
 - [![Pc_Home_Compare](https://img.shields.io/badge/Pc__Home__Compare-00E5FF)](https://github.com/d9rectdesk/Pc_Home_Compare) — $\color{#00E5FF}\text{Program that proves every live program runs from the PC-only programs home by comparing the two program lists and censusing live processes (the laptop 100 item 80). · Private · 4 saves · last active November 10, 2026}$
 - [![Self_Correct](https://img.shields.io/badge/Self__Correct-FFEA00)](https://github.com/d9rectdesk/Self_Correct) — $\color{#FFEA00}\text{A checker that reads code, finds mistakes, and suggests fixes — it never changes anything on its own. · Private · 4 saves · last active October 15, 2026}$
 - [![Skeletons](https://img.shields.io/badge/Skeletons-FFEA00)](https://github.com/d9rectdesk/Skeletons) — $\color{#FFEA00}\text{The starting frames: one good example of every kind of file, so new programs begin from something that already works. · Private · 4 saves · last active October 15, 2026}$
-- [![Solution_Scan](https://img.shields.io/badge/Solution__Scan-FFEA00)](https://github.com/d9rectdesk/Solution_Scan) — $\color{#FFEA00}\text{Scans open-source project code for working solutions to the estate's standing problems and digests where each mechanism lives. · Private · 5 saves · last active November 16, 2026}$
+- [![Solution_Scan](https://img.shields.io/badge/Solution__Scan-FFEA00)](https://github.com/d9rectdesk/Solution_Scan) — $\color{#FFEA00}\text{Scans open-source project code for working solutions to the estate's standing problems and digests where each mechanism lives. · Private · 6 saves · last active November 23, 2026}$
 - [![Web_Pet](https://img.shields.io/badge/Web__Pet-FF2A2A)](https://github.com/d9rectdesk/Web_Pet) — $\color{#FF2A2A}\text{The website chat with the animated pet built in — the pet dances and reacts while visitors chat. · Private · 4 saves · last active October 15, 2026}$
 - [![Conversation_Stitcher](https://img.shields.io/badge/Conversation__Stitcher-FF9F1C)](https://github.com/d9rectdesk/Conversation_Stitcher) — $\color{#FF9F1C}\text{Turns the crew's stitched conversation into sound. · Private · 3 saves · last active November 4, 2026}$
 - [![Count_Files](https://img.shields.io/badge/Count__Files-FF2A2A)](https://github.com/d9rectdesk/Count_Files) — $\color{#FF2A2A}\text{Count Files is a small utility that counts the files in a folder and reports the total. · Private · 3 saves · last active November 7, 2026}$
