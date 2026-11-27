@@ -8,14 +8,14 @@
   "repositories_public": 4,
   "repositories_private": 162,
   "own_projects": 164,
-  "saves_total": 9895,
+  "saves_total": 9899,
   "issues_closed": 69,
   "prs_merged": 22,
   "problems_fixed": 91,
   "faults_logged": 89,
   "faults_since_date": "October 21, 2026",
   "issues_open": 305,
-  "account_commits_total": 22513,
+  "account_commits_total": 22517,
   "goal": "ten clients at $299 a month",
   "status_date": "November 27, 2026",
   "status_bullets": [
@@ -882,7 +882,7 @@
           "color": "FF2A2A",
           "description": "This public profile page, its self-updating board, and its sponsor setup.",
           "visibility": "Public",
-          "saves": 99,
+          "saves": 103,
           "last_active": "November 27, 2026"
         },
         {
@@ -1780,5 +1780,196 @@
         "color": "#C77DFF"
       }
     ]
-  }
+  },
+  "crew": [
+    {
+      "name": "Duke",
+      "role": "Manager",
+      "color": "FF2A2A",
+      "blurb": [
+        "He plans the work, hands it to the right seat, and checks",
+        "every result himself before it counts."
+      ],
+      "models_lead": "His models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "called in only when a task needs it"
+        },
+        {
+          "name": "Qwen3-4B-Thinking-2507",
+          "size": "2.5 GB",
+          "tier": "together",
+          "note": "his everyday model — the small one he answers with first, loaded beside the other models"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung — his fallback"
+        }
+      ],
+      "note": "He can also respond through Muse Wonder in the cloud — one of the models he answers with, never his standing model, and never loaded on the machine."
+    },
+    {
+      "name": "Sarah",
+      "role": "Programmer",
+      "color": "FFEA00",
+      "blurb": [
+        "She writes the final code the crew ships, and signs it —",
+        "her keyed signature rides on her work, so anything she has",
+        "sealed is provably hers and untouched."
+      ],
+      "models_lead": "Her models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "she starts with it on a specific ask, and it makes the second pass over her code"
+        },
+        {
+          "name": "Qwen2.5-Coder-14B Abliterated",
+          "size": "9.0 GB",
+          "tier": "pair",
+          "note": "her standing seat model — the first pass on code"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung every seat starts from"
+        }
+      ],
+      "note": null
+    },
+    {
+      "name": "Ethan",
+      "role": "Hacker",
+      "color": "00E5FF",
+      "blurb": [
+        "He breaks things on purpose, before the world gets the",
+        "chance — if he says a weakness is real, he has already",
+        "proved it, and drafted the first fix."
+      ],
+      "models_lead": "His models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "he starts with it on a specific ask, and it makes the second pass over his work"
+        },
+        {
+          "name": "Qwen2.5-Coder-14B Abliterated",
+          "size": "9.0 GB",
+          "tier": "pair",
+          "note": "his standing seat model, served through Sarah's server"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung every seat starts from"
+        }
+      ],
+      "note": null
+    },
+    {
+      "name": "Kevin",
+      "role": "Operator",
+      "color": "76FF03",
+      "blurb": [
+        "He watches every program on the machine, restarts what",
+        "falls, and holds the blueprint the whole estate can be",
+        "rebuilt from."
+      ],
+      "models_lead": "His models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "his escalation rung, called in when a task needs it"
+        },
+        {
+          "name": "Huihui Qwen3-4B Abliterated",
+          "size": "2.5 GB",
+          "tier": "pair",
+          "note": "his standing seat model — one server of the pair, shared with Maya"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung every seat starts from"
+        }
+      ],
+      "note": null
+    },
+    {
+      "name": "Maya",
+      "role": "Receptionist",
+      "color": "FF9F1C",
+      "blurb": [
+        "The media lead. Voice, pictures, and video are hers —",
+        "every rendering runs under her hand."
+      ],
+      "models_lead": "Her models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "her escalation rung, called in when a task needs it"
+        },
+        {
+          "name": "Huihui Qwen3-4B Abliterated",
+          "size": "2.5 GB",
+          "tier": "pair",
+          "note": "her standing seat model — her server is one of the pair, shared with Kevin"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung every seat starts from"
+        }
+      ],
+      "note": null
+    },
+    {
+      "name": "Iris",
+      "role": "Observer",
+      "color": "C77DFF",
+      "blurb": [
+        "She watches the screen through a vision model and reports",
+        "exactly what she sees — if she did not see it, she says so."
+      ],
+      "models_lead": "Her models, largest first:",
+      "models": [
+        {
+          "name": "Muse Glimmer 30B Abliterated",
+          "size": "15.8 GB",
+          "tier": "alone",
+          "note": "her escalation rung, called in when a task needs it"
+        },
+        {
+          "name": "Qwen2.5-VL-7B-Instruct",
+          "size": "4.68 GB plus 0.85 GB projector file",
+          "tier": "pair",
+          "note": "her vision model, loaded for a task while part of the standing set parks"
+        },
+        {
+          "name": "Qwen3-1.7B",
+          "size": null,
+          "tier": "together",
+          "note": "the ladder's floor rung every seat starts from"
+        }
+      ],
+      "note": null
+    }
+  ]
 }
