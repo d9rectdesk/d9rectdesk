@@ -8,14 +8,14 @@
   "repositories_public": 4,
   "repositories_private": 162,
   "own_projects": 164,
-  "saves_total": 9904,
+  "saves_total": 9908,
   "issues_closed": 69,
   "prs_merged": 22,
   "problems_fixed": 91,
   "faults_logged": 89,
   "faults_since_date": "October 21, 2026",
   "issues_open": 305,
-  "account_commits_total": 22522,
+  "account_commits_total": 22526,
   "goal": "ten clients at $299 a month",
   "status_date": "November 27, 2026",
   "status_bullets": [
@@ -882,7 +882,7 @@
           "color": "FF2A2A",
           "description": "This public profile page, its self-updating board, and its sponsor setup.",
           "visibility": "Public",
-          "saves": 108,
+          "saves": 112,
           "last_active": "November 27, 2026"
         },
         {
@@ -1799,6 +1799,12 @@
           "note": "called in only when a task needs it"
         },
         {
+          "name": "HERETIC E4B Q8_0",
+          "size": "8 GB",
+          "tier": "pair",
+          "note": "his first seat engine, restored to his roster by Solomon's word"
+        },
+        {
           "name": "Qwen3-4B-Thinking-2507",
           "size": "2.5 GB",
           "tier": "together",
@@ -1811,7 +1817,7 @@
           "note": "the ladder's floor rung — his fallback"
         }
       ],
-      "note": "He can also respond through Muse Wonder in the cloud — one of the models he answers with, never his standing model, and never loaded on the machine."
+      "note": "He can also respond through Muse Wonder in the cloud — 2T in Memory — one of the models he answers with, never his standing model, and never loaded on the machine."
     },
     {
       "name": "Sarah",
