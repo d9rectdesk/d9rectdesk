@@ -1,1981 +1,1981 @@
 {
-  "version": 1,
-  "independence_count": 67,
-  "independence_of": 100,
-  "estate_counted_date": "November 27, 2026",
-  "fix_count_date": "November 17, 2026",
-  "repositories_total": 166,
-  "repositories_public": 4,
-  "repositories_private": 162,
-  "own_projects": 164,
-  "saves_total": 9908,
-  "issues_closed": 69,
-  "prs_merged": 22,
-  "problems_fixed": 91,
-  "faults_logged": 89,
-  "faults_since_date": "October 21, 2026",
-  "issues_open": 305,
-  "account_commits_total": 22526,
-  "goal": "ten clients at $299 a month",
-  "status_date": "November 27, 2026",
-  "status_bullets": [
-    "**Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.",
-    "**The DirectDesk website's current build stands ready** — a full responsive pass, proven on phone, tablet, and desktop widths; the site itself is live at directdesk.net. DirectDesk's goal: {{goal}}.",
-    "**The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; when the laptop is next on, they are pulled in at highest priority with automatic rollback if any check cannot pass.",
-    "**The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.",
-    "The laptop that runs Ra is powered off today; the staged updates apply when it returns."
-  ],
-  "featured": {
-    "repo": "3D_Model_Editor",
-    "version": 22,
-    "shipped": "November 2026",
-    "next": "in build"
-  },
-  "sections": [
+ "version": 1,
+ "independence_count": 67,
+ "independence_of": 100,
+ "estate_counted_date": "November 27, 2026",
+ "fix_count_date": "November 17, 2026",
+ "repositories_total": 166,
+ "repositories_public": 4,
+ "repositories_private": 162,
+ "own_projects": 164,
+ "saves_total": 9912,
+ "issues_closed": 69,
+ "prs_merged": 22,
+ "problems_fixed": 91,
+ "faults_logged": 89,
+ "faults_since_date": "October 21, 2026",
+ "issues_open": 305,
+ "account_commits_total": 22530,
+ "goal": "ten clients at $299 a month",
+ "status_date": "November 27, 2026",
+ "status_bullets": [
+  "**Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.",
+  "**The DirectDesk website's current build stands ready** — a full responsive pass, proven on phone, tablet, and desktop widths; the site itself is live at directdesk.net. DirectDesk's goal: {{goal}}.",
+  "**The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; when the laptop is next on, they are pulled in at highest priority with automatic rollback if any check cannot pass.",
+  "**The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.",
+  "The laptop that runs Ra is powered off today; the staged updates apply when it returns."
+ ],
+ "featured": {
+  "repo": "3D_Model_Editor",
+  "version": 22,
+  "shipped": "November 2026",
+  "next": "in build"
+ },
+ "sections": [
+  {
+   "name": "Ra system",
+   "projects": [
     {
-      "name": "Ra system",
-      "projects": [
-        {
-          "repo": "Ra",
-          "badge_label": "Ra",
-          "badge_enc": "Ra",
-          "color": "FF2A2A",
-          "description": "the laptop and phone applications: Ra.EXE for Windows on the laptop, and Ra.APK for Android on the phone.",
-          "visibility": "Private",
-          "saves": 5010,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "AI_WorkSpace",
-          "badge_label": "AI_WorkSpace",
-          "badge_enc": "AI__WorkSpace",
-          "color": "FF2A2A",
-          "description": "the offline management system for My PC - Drive Listener, voice player, model fetcher, wrappers, BAT chain.",
-          "visibility": "Private",
-          "saves": 155,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Open_Ra",
-          "badge_label": "Open_Ra",
-          "badge_enc": "Open__Ra",
-          "color": "FF2A2A",
-          "description": "The one launcher that brings the whole Ra system up on the laptop.",
-          "visibility": "Private",
-          "saves": 50,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Persona_Windows",
-          "badge_label": "Persona_Windows",
-          "badge_enc": "Persona__Windows",
-          "color": "FF2A2A",
-          "description": "The crew's windows: one window per persona, tiled in the two-column grid, each showing its persona's live feed under the matrix rain - symbols and capitals, bold and…",
-          "visibility": "Private",
-          "saves": 43,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Queue_Manager",
-          "badge_label": "Queue_Manager",
-          "badge_enc": "Queue__Manager",
-          "color": "76FF03",
-          "description": "The bookkeeper of the Ra work queue.",
-          "visibility": "Private",
-          "saves": 40,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Duke_Beacon",
-          "badge_label": "Duke_Beacon",
-          "badge_enc": "Duke__Beacon",
-          "color": "FF2A2A",
-          "description": "A small resident that makes the laptop's state visible without the postbox, the listener, or the queue.",
-          "visibility": "Private",
-          "saves": 26,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Kevin_Live_Work",
-          "badge_label": "Kevin_Live_Work",
-          "badge_enc": "Kevin__Live__Work",
-          "color": "76FF03",
-          "description": "Kevin Live Work is Kevin the Operator's live work engine in Ra, My standing agent system: it censuses the estate, restarts stopped residents and watchers by name, and…",
-          "visibility": "Private",
-          "saves": 27,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Drive_Listener",
-          "badge_label": "Drive_Listener",
-          "badge_enc": "Drive__Listener",
-          "color": "76FF03",
-          "description": "The program that carries out commands on the laptop.",
-          "visibility": "Private",
-          "saves": 32,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Contract_Build_Pipeline",
-          "badge_label": "Contract_Build_Pipeline",
-          "badge_enc": "Contract__Build__Pipeline",
-          "color": "FFEA00",
-          "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
-          "visibility": "Private",
-          "saves": 20,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Duke_Postbox_Poller",
-          "badge_label": "Duke_Postbox_Poller",
-          "badge_enc": "Duke__Postbox__Poller",
-          "color": "FF2A2A",
-          "description": "the laptop's half of the postbox - the small two-way channel between the laptop and the outside.",
-          "visibility": "Private",
-          "saves": 18,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Server_Guard",
-          "badge_label": "Server_Guard",
-          "badge_enc": "Server__Guard",
-          "color": "76FF03",
-          "description": "Server Guard Version 2 - never-blocking model server guard: health + graphics-card residency + real generation probe.",
-          "visibility": "Private",
-          "saves": 18,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Close_Ra",
-          "badge_label": "Close_Ra",
-          "badge_enc": "Close__Ra",
-          "color": "FF2A2A",
-          "description": "Shuts the whole Ra system down in one click, in an order that sticks: watchers and revivers first so nothing restarts mid-close, then the queue, the windows, the seat…",
-          "visibility": "Private",
-          "saves": 16,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Matrix_Rain",
-          "badge_label": "Matrix_Rain",
-          "badge_enc": "Matrix__Rain",
-          "color": "FF9F1C",
-          "description": "The falling matrix rain the persona windows wear.",
-          "visibility": "Private",
-          "saves": 14,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Trash_Eraser",
-          "badge_label": "Trash_Eraser",
-          "badge_enc": "Trash__Eraser",
-          "color": "76FF03",
-          "description": "A small tool for clearing out trash files for good.",
-          "visibility": "Private",
-          "saves": 13,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Network_Watch",
-          "badge_label": "Network_Watch",
-          "badge_enc": "Network__Watch",
-          "color": "76FF03",
-          "description": "Watches the laptop's network in stages - the router, internet anchors, and name resolution - and reports when the network is truly down.",
-          "visibility": "Private",
-          "saves": 12,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "PC_Operator",
-          "badge_label": "PC_Operator",
-          "badge_enc": "PC__Operator",
-          "color": "FFEA00",
-          "description": "PC Operator Version 1 - Sarah's priority command operator for the laptop (priority queue, preemption, sentinels, WHY records).",
-          "visibility": "Private",
-          "saves": 10,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Standing_Loop_Watch",
-          "badge_label": "Standing_Loop_Watch",
-          "badge_enc": "Standing__Loop__Watch",
-          "color": "76FF03",
-          "description": "The watcher that keeps the Order Intake program alive, so orders from the builder are never missed.",
-          "visibility": "Private",
-          "saves": 12,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Sweep_Caller",
-          "badge_label": "Sweep_Caller",
-          "badge_enc": "Sweep__Caller",
-          "color": "76FF03",
-          "description": "Sweep Caller runs the standing start-what's-missing sweep once a minute.",
-          "visibility": "Private",
-          "saves": 9,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Tool_Dispatcher",
-          "badge_label": "Tool_Dispatcher",
-          "badge_enc": "Tool__Dispatcher",
-          "color": "76FF03",
-          "description": "Ra's single doorway for seat tools.",
-          "visibility": "Private",
-          "saves": 9,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Command_Server",
-          "badge_label": "Command_Server",
-          "badge_enc": "Command__Server",
-          "color": "76FF03",
-          "description": "the laptop's protected command door.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Crew_Program_Author",
-          "badge_label": "Crew_Program_Author",
-          "badge_enc": "Crew__Program__Author",
-          "color": "FFEA00",
-          "description": "The crew's program-writing pipeline: an order for a new program runs through the crew - Duke breaks it into steps, Ethan drafts the code, Sarah writes the final code…",
-          "visibility": "Private",
-          "saves": 9,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Drive_Stall_Watchdog",
-          "badge_label": "Drive_Stall_Watchdog",
-          "badge_enc": "Drive__Stall__Watchdog",
-          "color": "76FF03",
-          "description": "Drive Stall Watchdog watches the Google Drive sync leg on the PC and, when a stall appears that the first responder cannot clear, runs the recovery, records the…",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 8, 2026"
-        },
-        {
-          "repo": "Idle_Offload",
-          "badge_label": "Idle_Offload",
-          "badge_enc": "Idle__Offload",
-          "color": "76FF03",
-          "description": "Idle Offload keeps watch over the crew's local AI model servers and unloads any model that has sat idle past its limit, freeing graphics memory and system memory for…",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 8, 2026"
-        },
-        {
-          "repo": "Iris_Image_Inspect",
-          "badge_label": "Iris_Image_Inspect",
-          "badge_enc": "Iris__Image__Inspect",
-          "color": "C77DFF",
-          "description": "How Iris, the crew's Observer, looks at a finished picture.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Powershell_Gate",
-          "badge_label": "Powershell_Gate",
-          "badge_enc": "Powershell__Gate",
-          "color": "76FF03",
-          "description": "PowerShell Gate is the one shared door every program on the PC uses to start PowerShell: one start at a time, starts spaced at least ten seconds apart machine-wide,…",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 8, 2026"
-        },
-        {
-          "repo": "Crew_Personas",
-          "badge_label": "Crew_Personas",
-          "badge_enc": "Crew__Personas",
-          "color": "FF2A2A",
-          "description": "Holds the persona files of the Ra crew - the standing instructions each seat loads before it works.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Duke_Postbox",
-          "badge_label": "Duke_Postbox",
-          "badge_enc": "Duke__Postbox",
-          "color": "FF2A2A",
-          "description": "The Google Apps Script postbox Duke, the laptop, and Wolf speak through - store-and-forward mailboxes and the tunnel beacon.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Puppy_100_Proofs",
-          "badge_label": "Puppy_100_Proofs",
-          "badge_enc": "Puppy__100__Proofs",
-          "color": "00E5FF",
-          "description": "End-to-end proof drivers for the laptop independence list: questions, image orders, and world questions proven through the crew's own window.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Sweep",
-          "badge_label": "Sweep",
-          "badge_enc": "Sweep",
-          "color": "76FF03",
-          "description": "Sweep checks the standing list of programs that should be running on the PC and starts any that are missing, so a program that stopped quietly is running again within…",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Tool_Registry",
-          "badge_label": "Tool_Registry",
-          "badge_enc": "Tool__Registry",
-          "color": "FF2A2A",
-          "description": "The tool registry for Ra, My standing agent system: the one list every tool call is checked against - each tool's name, the program that runs it, its owner, its…",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Boot_Singleton",
-          "badge_label": "Boot_Singleton",
-          "badge_enc": "Boot__Singleton",
-          "color": "76FF03",
-          "description": "The singleness gate every Ra resident starts through: a claim of process number plus creation time, so a boot can never raise two of anything.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Health_Watch",
-          "badge_label": "Health_Watch",
-          "badge_enc": "Health__Watch",
-          "color": "76FF03",
-          "description": "Kevin the Operator's resident health monitor.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Queue_Guardian",
-          "badge_label": "Queue_Guardian",
-          "badge_enc": "Queue__Guardian",
-          "color": "76FF03",
-          "description": "A small resident that lives outside the queue and keeps exactly two programs alive - the Queue Bridge Keeper and the Queue Manager - across logouts, logins, and…",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Findings_Queue_Keeper",
-          "badge_label": "Findings_Queue_Keeper",
-          "badge_enc": "Findings__Queue__Keeper",
-          "color": "76FF03",
-          "description": "Findings Queue Keeper Version 1 - one store for every estate finding: sweep, fingerprint, gate, lessons ledger.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "Order_Seat_Server",
-          "badge_label": "Order_Seat_Server",
-          "badge_enc": "Order__Seat__Server",
-          "color": "76FF03",
-          "description": "Order Seat Server stands up one crew seat's model server (llama-server) on the computer: clears the seat's port, starts the server windowless with its output in the…",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 8, 2026"
-        },
-        {
-          "repo": "Outside_Helper",
-          "badge_label": "Outside_Helper",
-          "badge_enc": "Outside__Helper",
-          "color": "76FF03",
-          "description": "The Outside Helper: the black-box recorder and the guardian service that watch Ra from outside it, plus the one canonical copy of the shared cure text the seven…",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Sarah_Seal",
-          "badge_label": "Sarah_Seal",
-          "badge_enc": "Sarah__Seal",
-          "color": "FFEA00",
-          "description": "Sarah's keyed signature system for crew-written programs.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Screen_Watch",
-          "badge_label": "Screen_Watch",
-          "badge_enc": "Screen__Watch",
-          "color": "C77DFF",
-          "description": "The estate's screen watcher.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Degenerate_Output_Guard",
-          "badge_label": "Degenerate_Output_Guard",
-          "badge_enc": "Degenerate__Output__Guard",
-          "color": "76FF03",
-          "description": "Stops model output that degenerates into repetition loops - the failure that once flooded the persona windows with the same words hundreds of times.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Move_Synced_Programs_To_Pc_Home",
-          "badge_label": "Move_Synced_Programs_To_Pc_Home",
-          "badge_enc": "Move__Synced__Programs__To__Pc__Home",
-          "color": "76FF03",
-          "description": "Two-stage mover that moves the seven programs the laptop 100 item 80 census caught running from the synced programs home into the PC-only programs home, with checksum…",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Board_Keeper",
-          "badge_label": "Board_Keeper",
-          "badge_enc": "Board__Keeper",
-          "color": "FF2A2A",
-          "description": "Board Keeper Version 1: the one owner of the Progress Board's state file; reads dropped event files, keeps the stages, the feed, and the headline sentences true.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Crew_Chain_Keeper",
-          "badge_label": "Crew_Chain_Keeper",
-          "badge_enc": "Crew__Chain__Keeper",
-          "color": "76FF03",
-          "description": "Keeps the crew conversation moving without idle gaps.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Crew_Conversation",
-          "badge_label": "Crew_Conversation",
-          "badge_enc": "Crew__Conversation",
-          "color": "FF2A2A",
-          "description": "The crew conversation itself: the seats take their turns through a shared feed, and every message crosses a quality gate before it lands - looping or malformed text…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Crew_Job_Wrapper",
-          "badge_label": "Crew_Job_Wrapper",
-          "badge_enc": "Crew__Job__Wrapper",
-          "color": "76FF03",
-          "description": "The envelope that carries a crew job through the queue.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Crew_Pixel_Tracker",
-          "badge_label": "Crew_Pixel_Tracker",
-          "badge_enc": "Crew__Pixel__Tracker",
-          "color": "FF9F1C",
-          "description": "Turns the estate's finished work into a growing picture.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Crew_Pixel_Viewer",
-          "badge_label": "Crew_Pixel_Viewer",
-          "badge_enc": "Crew__Pixel__Viewer",
-          "color": "FF9F1C",
-          "description": "Crew Pixel Viewer Version 2: a small standalone window that shows the Crew Pixel Picture as the crew paints it, sized from the picture file's own dimensions.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Crew_Seat_Call",
-          "badge_label": "Crew_Seat_Call",
-          "badge_enc": "Crew__Seat__Call",
-          "color": "76FF03",
-          "description": "The small caller every Ra program uses to talk to one crew seat's local model.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Drive_Stall_Recovery",
-          "badge_label": "Drive_Stall_Recovery",
-          "badge_enc": "Drive__Stall__Recovery",
-          "color": "76FF03",
-          "description": "The recovery procedure for a stalled Google Drive sync, as a program.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Duke_Voice_TTS",
-          "badge_label": "Duke_Voice_TTS",
-          "badge_enc": "Duke__Voice__TTS",
-          "color": "FF9F1C",
-          "description": "Duke's voice as a program.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Duplicate_Watch",
-          "badge_label": "Duplicate_Watch",
-          "badge_enc": "Duplicate__Watch",
-          "color": "76FF03",
-          "description": "Duplicate Watch keeps a census of the helper programs running on the PC and reports any that are running more than once.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Estate_Housekeeper",
-          "badge_label": "Estate_Housekeeper",
-          "badge_enc": "Estate__Housekeeper",
-          "color": "76FF03",
-          "description": "One double-click run, made while the estate is fully stopped.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Estate_Organizer",
-          "badge_label": "Estate_Organizer",
-          "badge_enc": "Estate__Organizer",
-          "color": "76FF03",
-          "description": "Inventories the whole computer and tidies the programs folder.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Integrity_Watch_V1",
-          "badge_label": "Integrity_Watch_V1",
-          "badge_enc": "Integrity__Watch__V1",
-          "color": "00E5FF",
-          "description": "Integrity Watch Version 1 - continuous SHA-256 self-audit program for an artificial intelligence's own estate.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Kevin_Panel_Feed",
-          "badge_label": "Kevin_Panel_Feed",
-          "badge_enc": "Kevin__Panel__Feed",
-          "color": "76FF03",
-          "description": "Kevin Panel Feed Version 3: fills Kevin's pane in the Persona Windows face with plain factual lines assembled from the estate's own instrument readings, plus a…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Local_Duke_Window",
-          "badge_label": "Local_Duke_Window",
-          "badge_enc": "Local__Duke__Window",
-          "color": "FF2A2A",
-          "description": "My typing window to the local Duke seat.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Loop_Walls",
-          "badge_label": "Loop_Walls",
-          "badge_enc": "Loop__Walls",
-          "color": "FF2A2A",
-          "description": "The two walls every crew message crosses.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Order_Seat_Forward",
-          "badge_label": "Order_Seat_Forward",
-          "badge_enc": "Order__Seat__Forward",
-          "color": "76FF03",
-          "description": "Order Seat Forward Version 1: starts one seat's Seat Forwarder and proves the whole partner path to the seat's model with a real proof request, recorded in a receipt.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Persona_Window",
-          "badge_label": "Persona_Window",
-          "badge_enc": "Persona__Window",
-          "color": "FF2A2A",
-          "description": "One window for one persona.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Postbox_Freight_Send",
-          "badge_label": "Postbox_Freight_Send",
-          "badge_enc": "Postbox__Freight__Send",
-          "color": "FF2A2A",
-          "description": "Sends one file from the laptop through the Apps Script mailbox as base64 freight: a manifest message (name, byte count, hash, chunk count) followed by numbered chunk…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Postbox_Mailbox_Repair",
-          "badge_label": "Postbox_Mailbox_Repair",
-          "badge_enc": "Postbox__Mailbox__Repair",
-          "color": "FF2A2A",
-          "description": "The repair tool for a jammed postbox.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Queue_Bridge_Keeper",
-          "badge_label": "Queue_Bridge_Keeper",
-          "badge_enc": "Queue__Bridge__Keeper",
-          "color": "76FF03",
-          "description": "The ferry between the synced queue inbox and the Queue Manager's own home on the laptop.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Queue_File_Job",
-          "badge_label": "Queue_File_Job",
-          "badge_enc": "Queue__File__Job",
-          "color": "76FF03",
-          "description": "The small tool that files a job into the Ra queue.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Ra_Self_Check",
-          "badge_label": "Ra_Self_Check",
-          "badge_enc": "Ra__Self__Check",
-          "color": "76FF03",
-          "description": "Ra's standing self-check.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Resource_Watchdog",
-          "badge_label": "Resource_Watchdog",
-          "badge_enc": "Resource__Watchdog",
-          "color": "76FF03",
-          "description": "Resource Watchdog Version 1: the watcher of the watcher; checks the Resource Manager's heartbeat and restarts the Resource Manager, with a written claim receipt, when…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Seat_Forwarder",
-          "badge_label": "Seat_Forwarder",
-          "badge_enc": "Seat__Forwarder",
-          "color": "76FF03",
-          "description": "Gives a second seat its own address onto a shared model server.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Start_Estate",
-          "badge_label": "Start_Estate",
-          "badge_enc": "Start__Estate",
-          "color": "FF2A2A",
-          "description": "The estate's starter: one double-click runs the Estate Starter program, which brings the whole team up on the PC.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Stop_Estate",
-          "badge_label": "Stop_Estate",
-          "badge_enc": "Stop__Estate",
-          "color": "FF2A2A",
-          "description": "Stops the whole estate and holds it down.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Tunnel_Guardian",
-          "badge_label": "Tunnel_Guardian",
-          "badge_enc": "Tunnel__Guardian",
-          "color": "76FF03",
-          "description": "The resident guardian of the laptop's three communication legs - the postbox poller, the Drive listener, and the tunnel.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Tunnel_Verdict_Beacon",
-          "badge_label": "Tunnel_Verdict_Beacon",
-          "badge_enc": "Tunnel__Verdict__Beacon",
-          "color": "FF2A2A",
-          "description": "The verdict mathematics of the tunnel estate.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Watchdog_Supervisor",
-          "badge_label": "Watchdog_Supervisor",
-          "badge_enc": "Watchdog__Supervisor",
-          "color": "76FF03",
-          "description": "The supervisor over the Drive Stall Watchdog - no guard sleeps unwatched.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Watch_Engine",
-          "badge_label": "Watch_Engine",
-          "badge_enc": "Watch__Engine",
-          "color": "76FF03",
-          "description": "Watches the work engine for real progress.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Duke_Pen",
-          "badge_label": "Duke_Pen",
-          "badge_enc": "Duke__Pen",
-          "color": "FF2A2A",
-          "description": "Duke Pen - the paper Duke and Ra the Sun living on the Windows desktop.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Xubuntu_Cluster_Node",
-          "badge_label": "Xubuntu_Cluster_Node",
-          "badge_enc": "Xubuntu__Cluster__Node",
-          "color": "76FF03",
-          "description": "Xubuntu Cluster Node - turns an Xubuntu machine into a compute node that takes jobs over the local network.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Autostart_Reproof",
-          "badge_label": "Autostart_Reproof",
-          "badge_enc": "Autostart__Reproof",
-          "color": "00E5FF",
-          "description": "Instrument that proves Ra returned by login autostart after a real reboot (the laptop 100 item 19).",
-          "visibility": "Private",
-          "saves": 1,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Face_Stand_Check",
-          "badge_label": "Face_Stand_Check",
-          "badge_enc": "Face__Stand__Check",
-          "color": "00E5FF",
-          "description": "Watcher that proves the Beacon reads FACE 1 OF 1 across a full day of status files (the laptop 100 item 26).",
-          "visibility": "Private",
-          "saves": 1,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Seat_Terminal_Proof",
-          "badge_label": "Seat_Terminal_Proof",
-          "badge_enc": "Seat__Terminal__Proof",
-          "color": "00E5FF",
-          "description": "Watcher that proves a seat server starts on demand with no server terminal window (the laptop 100 item 25).",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 19, 2026"
-        }
-      ]
+     "repo": "Ra",
+     "badge_label": "Ra",
+     "badge_enc": "Ra",
+     "color": "FF2A2A",
+     "description": "the laptop and phone applications: Ra.EXE for Windows on the laptop, and Ra.APK for Android on the phone.",
+     "visibility": "Private",
+     "saves": 5010,
+     "last_active": "November 10, 2026"
     },
     {
-      "name": "Memory",
-      "projects": [
-        {
-          "repo": "DirectDesk_Offline_Memory",
-          "badge_label": "DirectDesk_Offline_Memory",
-          "badge_enc": "DirectDesk__Offline__Memory",
-          "color": "FF2A2A",
-          "description": "My crew's one living memory: a single private store every seat reads and writes.",
-          "visibility": "Private",
-          "saves": 225,
-          "last_active": "November 21, 2026"
-        },
-        {
-          "repo": "Persona_Memory",
-          "badge_label": "Persona_Memory",
-          "badge_enc": "Persona__Memory",
-          "color": "FF2A2A",
-          "description": "Persona Memory Version 1 - per-persona memory stores for Duke, Ethan, Maya and Sarah (SQLite FTS5 + sqlite-vec, mem0 write gate).",
-          "visibility": "Private",
-          "saves": 17,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Memory_Compiler",
-          "badge_label": "Memory_Compiler",
-          "badge_enc": "Memory__Compiler",
-          "color": "FF2A2A",
-          "description": "A tool that packs everything the AI helpers know into tidy bundles they can read and learn from.",
-          "visibility": "Private",
-          "saves": 14,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Fetch_Knowledge",
-          "badge_label": "Fetch_Knowledge",
-          "badge_enc": "Fetch__Knowledge",
-          "color": "FF2A2A",
-          "description": "The crew's internet reading tool.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Memory_Compiler_V1",
-          "badge_label": "Memory_Compiler_V1",
-          "badge_enc": "Memory__Compiler__V1",
-          "color": "FF2A2A",
-          "description": "Compiles the estate's memory files into usable packs.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Memory_Compiler_V2",
-          "badge_label": "Memory_Compiler_V2",
-          "badge_enc": "Memory__Compiler__V2",
-          "color": "FF2A2A",
-          "description": "Version 2 of the Memory Compiler.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        }
-      ]
+     "repo": "AI_WorkSpace",
+     "badge_label": "AI_WorkSpace",
+     "badge_enc": "AI__WorkSpace",
+     "color": "FF2A2A",
+     "description": "the offline management system for My PC - Drive Listener, voice player, model fetcher, wrappers, BAT chain.",
+     "visibility": "Private",
+     "saves": 155,
+     "last_active": "November 9, 2026"
     },
     {
-      "name": "DirectDesk business",
-      "projects": [
-        {
-          "repo": "DirectDesk_Tools",
-          "badge_label": "DirectDesk_Tools",
-          "badge_enc": "DirectDesk__Tools",
-          "color": "FF2A2A",
-          "description": "The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from.",
-          "visibility": "Private",
-          "saves": 2493,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "d9rectdesk",
-          "badge_label": "d9rectdesk",
-          "badge_enc": "d9rectdesk",
-          "color": "FF2A2A",
-          "description": "This public profile page, its self-updating board, and its sponsor setup.",
-          "visibility": "Public",
-          "saves": 112,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Webchat_V2",
-          "badge_label": "Webchat_V2",
-          "badge_enc": "Webchat__V2",
-          "color": "FF2A2A",
-          "description": "website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen).",
-          "visibility": "Private",
-          "saves": 45,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "directdesk-voice",
-          "badge_label": "directdesk-voice",
-          "badge_enc": "directdesk--voice",
-          "color": "FF2A2A",
-          "description": "DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use).",
-          "visibility": "Private",
-          "saves": 32,
-          "last_active": "October 8, 2026"
-        },
-        {
-          "repo": "Webchat_V3",
-          "badge_label": "Webchat_V3",
-          "badge_enc": "Webchat__V3",
-          "color": "FF2A2A",
-          "description": "clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble.",
-          "visibility": "Private",
-          "saves": 29,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "DirectDesk_Webchat_Agent",
-          "badge_label": "DirectDesk_Webchat_Agent",
-          "badge_enc": "DirectDesk__Webchat__Agent",
-          "color": "FF2A2A",
-          "description": "DirectDesk Webchat Agent — an embeddable website chat that runs a small Gemma model in the visitor's browser and answers from a SQLite database of DirectDesk facts.",
-          "visibility": "Private",
-          "saves": 31,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Webchat",
-          "badge_label": "Webchat",
-          "badge_enc": "Webchat",
-          "color": "FF2A2A",
-          "description": "DirectDesk standalone website chat bubble - its own exe, local model, facts-file trained, visitor-walled.",
-          "visibility": "Private",
-          "saves": 23,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "directdesk-spec",
-          "badge_label": "directdesk-spec",
-          "badge_enc": "directdesk--spec",
-          "color": "FF2A2A",
-          "description": "All specifications — the main app spec, the webchat spec, the feature list, research, and templates.",
-          "visibility": "Private",
-          "saves": 13,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": ".github",
-          "badge_label": ".github",
-          "badge_enc": ".github",
-          "color": "FF2A2A",
-          "description": "Account-level setup for this profile: the sponsor button and profile configuration.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "directdesk-toolbox-core",
-          "badge_label": "directdesk-toolbox-core",
-          "badge_enc": "directdesk--toolbox--core",
-          "color": "FF2A2A",
-          "description": "The offline agent core — plain-language request in, correct tool selected and run, result out.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "October 12, 2026"
-        },
-        {
-          "repo": "directdesk-tool-arg-validator",
-          "badge_label": "directdesk-tool-arg-validator",
-          "badge_enc": "directdesk--tool--arg--validator",
-          "color": "FF2A2A",
-          "description": "Validate and coerce kwargs against a tool manifest schema.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "directdesk-tool-cycle-finder",
-          "badge_label": "directdesk-tool-cycle-finder",
-          "badge_enc": "directdesk--tool--cycle--finder",
-          "color": "FF2A2A",
-          "description": "DFS cycle detection on an adjacency dict — zero dependencies.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "directdesk-tool-json-extractor",
-          "badge_label": "directdesk-tool-json-extractor",
-          "badge_enc": "directdesk--tool--json--extractor",
-          "color": "FF2A2A",
-          "description": "Extract a JSON object from messy LLM output.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Maya_Media_Render",
-          "badge_label": "Maya_Media_Render",
-          "badge_enc": "Maya__Media__Render",
-          "color": "FF9F1C",
-          "description": "The picture-making program under Maya, who owns all media.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Solomon_Order_Intake",
-          "badge_label": "Solomon_Order_Intake",
-          "badge_enc": "Solomon__Order__Intake",
-          "color": "FF2A2A",
-          "description": "Lets the builder give orders to the crew in his own words.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Maya_Silence",
-          "badge_label": "Maya_Silence",
-          "badge_enc": "Maya__Silence",
-          "color": "FF9F1C",
-          "description": "Maya's standing reports on what the crew is doing.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "directdesk-suspended-work",
-          "badge_label": "directdesk-suspended-work",
-          "badge_enc": "directdesk--suspended--work",
-          "color": "FF2A2A",
-          "description": "Suspended DirectDesk Tools work — backup of in-flight tasks with resume instructions.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 10, 2026"
-        }
-      ]
+     "repo": "Open_Ra",
+     "badge_label": "Open_Ra",
+     "badge_enc": "Open__Ra",
+     "color": "FF2A2A",
+     "description": "The one launcher that brings the whole Ra system up on the laptop.",
+     "visibility": "Private",
+     "saves": 50,
+     "last_active": "November 10, 2026"
     },
     {
-      "name": "Tools and utilities",
-      "projects": [
-        {
-          "repo": "Sudo_V1",
-          "badge_label": "Sudo_V1",
-          "badge_enc": "Sudo__V1",
-          "color": "FFEA00",
-          "description": "Sudo Service Version 1 - Sarah-gated admin escalation for the operating set.",
-          "visibility": "Private",
-          "saves": 29,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Web_Chat",
-          "badge_label": "Web_Chat",
-          "badge_enc": "Web__Chat",
-          "color": "FF2A2A",
-          "description": "A chat window for a website.",
-          "visibility": "Private",
-          "saves": 16,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Model_Workshop",
-          "badge_label": "Model_Workshop",
-          "badge_enc": "Model__Workshop",
-          "color": "76FF03",
-          "description": "The workshop for AI model files — where models are checked, prepared, and kept in order.",
-          "visibility": "Private",
-          "saves": 14,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Achievements_Log",
-          "badge_label": "Achievements_Log",
-          "badge_enc": "Achievements__Log",
-          "color": "FF2A2A",
-          "description": "The estate's honours list: the running log of instrument-proven achievements.",
-          "visibility": "Private",
-          "saves": 13,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "Desktop_Pet",
-          "badge_label": "Desktop_Pet",
-          "badge_enc": "Desktop__Pet",
-          "color": "FF2A2A",
-          "description": "A small pet that lives on the computer screen and keeps company while I work.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "GitHub_Sync",
-          "badge_label": "GitHub_Sync",
-          "badge_enc": "GitHub__Sync",
-          "color": "76FF03",
-          "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Killswitch",
-          "badge_label": "Killswitch",
-          "badge_enc": "Killswitch",
-          "color": "76FF03",
-          "description": "The estate Killswitch Version 1 - one action closes all AI background activity in order.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Toolbox",
-          "badge_label": "Toolbox",
-          "badge_enc": "Toolbox",
-          "color": "FF2A2A",
-          "description": "My box of small tools — each one does a single job.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Control_Terminal",
-          "badge_label": "Control_Terminal",
-          "badge_enc": "Control__Terminal",
-          "color": "FF2A2A",
-          "description": "Control Terminal (Local Duke Window) - My input terminal: Killswitch panel, Clean Slate, Start, commander dialogue, fast lane.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Video_Gen",
-          "badge_label": "Video_Gen",
-          "badge_enc": "Video__Gen",
-          "color": "FF9F1C",
-          "description": "The estate's video maker.",
-          "visibility": "Private",
-          "saves": 7,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Voice_Player",
-          "badge_label": "Voice_Player",
-          "badge_enc": "Voice__Player",
-          "color": "FF9F1C",
-          "description": "The laptop's single voice queue: everything spoken on My PC goes through it in arrival order, nothing talking over anything.",
-          "visibility": "Private",
-          "saves": 8,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Payload_Builder",
-          "badge_label": "Payload_Builder",
-          "badge_enc": "Payload__Builder",
-          "color": "FFEA00",
-          "description": "Payload Builder Version 1 - the only sanctioned command assembler for the Drive loop, with result checking.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "Start_Whats_Missing",
-          "badge_label": "Start_Whats_Missing",
-          "badge_enc": "Start__Whats__Missing",
-          "color": "76FF03",
-          "description": "The sweep that keeps the estate complete.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Sync_Scheduler",
-          "badge_label": "Sync_Scheduler",
-          "badge_enc": "Sync__Scheduler",
-          "color": "76FF03",
-          "description": "Sync Scheduler Version 1 - staged local mover flushing the Drive loop lanes every 5 seconds, commands first.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "System_Logger_V1",
-          "badge_label": "System_Logger_V1",
-          "badge_enc": "System__Logger__V1",
-          "color": "76FF03",
-          "description": "System Logger Version 1 - frozen installed build (estate tool).",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "Text_Layer",
-          "badge_label": "Text_Layer",
-          "badge_enc": "Text__Layer",
-          "color": "FF9F1C",
-          "description": "Puts true words and numbers onto pictures.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Worker_Ladder",
-          "badge_label": "Worker_Ladder",
-          "badge_enc": "Worker__Ladder",
-          "color": "00E5FF",
-          "description": "A test rig that answers one question: how many small models can work at once? It runs pairs of model servers side by side through simultaneous generation, load/unload…",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Offline_Patch_Kit_V1",
-          "badge_label": "Offline_Patch_Kit_V1",
-          "badge_enc": "Offline__Patch__Kit__V1",
-          "color": "FFEA00",
-          "description": "Offline Patch Kit Version 1 - review gate and turn machinery for the local crew.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "Source_Auditor",
-          "badge_label": "Source_Auditor",
-          "badge_enc": "Source__Auditor",
-          "color": "00E5FF",
-          "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 9, 2026"
-        },
-        {
-          "repo": "System_Logger_V2",
-          "badge_label": "System_Logger_V2",
-          "badge_enc": "System__Logger__V2",
-          "color": "76FF03",
-          "description": "System Logger Version 2 - full diagnostics + brains feed (estate tool).",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "October 22, 2026"
-        },
-        {
-          "repo": "Window_Keeper",
-          "badge_label": "Window_Keeper",
-          "badge_enc": "Window__Keeper",
-          "color": "76FF03",
-          "description": "Keeps the estate's relaunch windows alive: the keeper censuses the five windows every 30 seconds and revives any that died on their own.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Conversation_Organizer",
-          "badge_label": "Conversation_Organizer",
-          "badge_enc": "Conversation__Organizer",
-          "color": "FF2A2A",
-          "description": "Runs the crew's conversation cycles.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Pc_Home_Compare",
-          "badge_label": "Pc_Home_Compare",
-          "badge_enc": "Pc__Home__Compare",
-          "color": "00E5FF",
-          "description": "Program that proves every live program runs from the PC-only programs home by comparing the two program lists and censusing live processes (the laptop 100 item 80).",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Self_Correct",
-          "badge_label": "Self_Correct",
-          "badge_enc": "Self__Correct",
-          "color": "FFEA00",
-          "description": "A checker that reads code, finds mistakes, and suggests fixes — it never changes anything on its own.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Skeletons",
-          "badge_label": "Skeletons",
-          "badge_enc": "Skeletons",
-          "color": "FFEA00",
-          "description": "The starting frames: one good example of every kind of file, so new programs begin from something that already works.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Solution_Scan",
-          "badge_label": "Solution_Scan",
-          "badge_enc": "Solution__Scan",
-          "color": "FFEA00",
-          "description": "Scans open-source project code for working solutions to the estate's standing problems and digests where each mechanism lives.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "November 23, 2026"
-        },
-        {
-          "repo": "Web_Pet",
-          "badge_label": "Web_Pet",
-          "badge_enc": "Web__Pet",
-          "color": "FF2A2A",
-          "description": "The website chat with the animated pet built in — the pet dances and reacts while visitors chat.",
-          "visibility": "Private",
-          "saves": 4,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Conversation_Stitcher",
-          "badge_label": "Conversation_Stitcher",
-          "badge_enc": "Conversation__Stitcher",
-          "color": "FF9F1C",
-          "description": "Turns the crew's stitched conversation into sound.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Count_Files",
-          "badge_label": "Count_Files",
-          "badge_enc": "Count__Files",
-          "color": "FF2A2A",
-          "description": "Count Files is a small utility that counts the files in a folder and reports the total.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Feed_Post",
-          "badge_label": "Feed_Post",
-          "badge_enc": "Feed__Post",
-          "color": "FF2A2A",
-          "description": "Posts one line into the crew conversation feed.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Fetch_Model",
-          "badge_label": "Fetch_Model",
-          "badge_enc": "Fetch__Model",
-          "color": "76FF03",
-          "description": "Gets a model file from Hugging Face into its proper home on My PC.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 5, 2026"
-        },
-        {
-          "repo": "File_Manager",
-          "badge_label": "File_Manager",
-          "badge_enc": "File__Manager",
-          "color": "76FF03",
-          "description": "Carries out file-management jobs on the PC.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Fix_Runtime",
-          "badge_label": "Fix_Runtime",
-          "badge_enc": "Fix__Runtime",
-          "color": "FFEA00",
-          "description": "Repairs the runtime layer of the estate's case-flip corruption: letter-case flips in the names after a dot (like os.envIron for os.environ) that compile cleanly and…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 5, 2026"
-        },
-        {
-          "repo": "Fix_Syntax",
-          "badge_label": "Fix_Syntax",
-          "badge_enc": "Fix__Syntax",
-          "color": "FFEA00",
-          "description": "Repairs single-letter case flips in the estate's Python files - flipped keywords, builtin names, and escape letters inside strings - then compile-checks every file…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 5, 2026"
-        },
-        {
-          "repo": "Kokoro_Render",
-          "badge_label": "Kokoro_Render",
-          "badge_enc": "Kokoro__Render",
-          "color": "FF9F1C",
-          "description": "Renders one text file to one spoken audio file with the Kokoro-82M text-to-speech model.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Model_Call",
-          "badge_label": "Model_Call",
-          "badge_enc": "Model__Call",
-          "color": "76FF03",
-          "description": "Runs one question against one model and prints the answer with its receipt.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Model_Park",
-          "badge_label": "Model_Park",
-          "badge_enc": "Model__Park",
-          "color": "76FF03",
-          "description": "Frees the graphics card on demand.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 5, 2026"
-        },
-        {
-          "repo": "Move_All_Models",
-          "badge_label": "Move_All_Models",
-          "badge_enc": "Move__All__Models",
-          "color": "76FF03",
-          "description": "The model consolidation run: it moves every AI model into one single home folder, renames that folder under the naming law, and sweeps every reference to the old…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 5, 2026"
-        },
-        {
-          "repo": "Order_Image_Gen",
-          "badge_label": "Order_Image_Gen",
-          "badge_enc": "Order__Image__Gen",
-          "color": "FF9F1C",
-          "description": "The intake's image-order runner.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Qrcodegen",
-          "badge_label": "Qrcodegen",
-          "badge_enc": "Qrcodegen",
-          "color": "FF2A2A",
-          "description": "A QR code generator library in Python (the Nayuki library) carried for the estate's programs, so anything that needs a QR code can make one locally.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Resource_Manager",
-          "badge_label": "Resource_Manager",
-          "badge_enc": "Resource__Manager",
-          "color": "76FF03",
-          "description": "The standing resource manager for the whole device, built after a freeze locked the machine.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "System_Logger",
-          "badge_label": "System_Logger",
-          "badge_enc": "System__Logger",
-          "color": "76FF03",
-          "description": "The system logger for the laptop.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Tool_Forge",
-          "badge_label": "Tool_Forge",
-          "badge_enc": "Tool__Forge",
-          "color": "FFEA00",
-          "description": "Tool Forge is the crew's tool builder.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 7, 2026"
-        },
-        {
-          "repo": "Web_Fetch",
-          "badge_label": "Web_Fetch",
-          "badge_enc": "Web__Fetch",
-          "color": "FF2A2A",
-          "description": "The crew's internet research tool.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Web_Search",
-          "badge_label": "Web_Search",
-          "badge_enc": "Web__Search",
-          "color": "FF2A2A",
-          "description": "Gives the local models a way to search the web.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Wedge_Cut",
-          "badge_label": "Wedge_Cut",
-          "badge_enc": "Wedge__Cut",
-          "color": "76FF03",
-          "description": "Cuts one wedged Drive Listener command loose without touching any resident.",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 4, 2026"
-        },
-        {
-          "repo": "Black_Box_Recorder",
-          "badge_label": "Black_Box_Recorder",
-          "badge_enc": "Black__Box__Recorder",
-          "color": "76FF03",
-          "description": "the laptop's flight recorder: a five-second snapshot of every program, the graphics card, power, sessions, and Windows errors into a local ring file, with the minutes…",
-          "visibility": "Private",
-          "saves": 3,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "Self_Correct_V1",
-          "badge_label": "Self_Correct_V1",
-          "badge_enc": "Self__Correct__V1",
-          "color": "FFEA00",
-          "description": "A fast offline self-audit engine an AI runs against work it is about to call done.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Online_Lookup",
-          "badge_label": "Online_Lookup",
-          "badge_enc": "Online__Lookup",
-          "color": "76FF03",
-          "description": "Online Lookup - the laptop-side worker for Commander online lookup: searches and fetches on the machine's own internet and hands the pages' text to a…",
-          "visibility": "Private",
-          "saves": 1,
-          "last_active": "November 10, 2026"
-        }
-      ]
+     "repo": "Persona_Windows",
+     "badge_label": "Persona_Windows",
+     "badge_enc": "Persona__Windows",
+     "color": "FF2A2A",
+     "description": "The crew's windows: one window per persona, tiled in the two-column grid, each showing its persona's live feed under the matrix rain - symbols and capitals, bold and…",
+     "visibility": "Private",
+     "saves": 43,
+     "last_active": "November 10, 2026"
     },
     {
-      "name": "Other builds",
-      "projects": [
-        {
-          "repo": "Antigravity_Copilot",
-          "badge_label": "Antigravity_Copilot",
-          "badge_enc": "Antigravity__Copilot",
-          "color": "FF2A2A",
-          "description": "My offline copilot: an AI helper whose memory is plain files, so any AI model can pick up where the last one left off.",
-          "visibility": "Private",
-          "saves": 216,
-          "last_active": "October 17, 2026"
-        },
-        {
-          "repo": "3D_Model_Editor",
-          "badge_label": "3D_Model_Editor",
-          "badge_enc": "3D__Model__Editor",
-          "color": "FF2A2A",
-          "description": "A 3D model editor and rigging tool that runs in the browser: place and name rig points, face their forward arrows, sculpt and paint the model, test…",
-          "visibility": "Public",
-          "saves": 217,
-          "last_active": "November 27, 2026"
-        },
-        {
-          "repo": "Antigravity_Copilot_CMD",
-          "badge_label": "Antigravity_Copilot_CMD",
-          "badge_enc": "Antigravity__Copilot__CMD",
-          "color": "FF2A2A",
-          "description": "Antigravity Copilot - command-line single-agent AI.",
-          "visibility": "Private",
-          "saves": 137,
-          "last_active": "October 17, 2026"
-        },
-        {
-          "repo": "Si_Scientist",
-          "badge_label": "Si_Scientist",
-          "badge_enc": "Si__Scientist",
-          "color": "FF2A2A",
-          "description": "A standalone Android science application. What it studies stays under wraps until it is ready.",
-          "visibility": "Private",
-          "saves": 59,
-          "last_active": "October 20, 2026"
-        },
-        {
-          "repo": "Complex_Agent",
-          "badge_label": "Complex_Agent",
-          "badge_enc": "Complex__Agent",
-          "color": "FF2A2A",
-          "description": "A team of AI helpers in one program — several bots work together on what you ask, on My own computer.",
-          "visibility": "Private",
-          "saves": 30,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Simple_Bot_V3",
-          "badge_label": "Simple_Bot_V3",
-          "badge_enc": "Simple__Bot__V3",
-          "color": "FF2A2A",
-          "description": "a crew of bots - one controller/front bot pending input, tasked worker bots in their own processes, mirror council, bot-to-bot messages, shared data work.",
-          "visibility": "Private",
-          "saves": 27,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Simple_Bot",
-          "badge_label": "Simple_Bot",
-          "badge_enc": "Simple__Bot",
-          "color": "FF2A2A",
-          "description": "A single offline chatbot that runs on My computer and answers from its own knowledge files — no internet needed.",
-          "visibility": "Private",
-          "saves": 21,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Simple_Bot_V2",
-          "badge_label": "Simple_Bot_V2",
-          "badge_enc": "Simple__Bot__V2",
-          "color": "FF2A2A",
-          "description": "first ran on the owner's PC + logging-law heartbeat + honest model step + quiet console.",
-          "visibility": "Private",
-          "saves": 18,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Antigravity_Copilot_GUI",
-          "badge_label": "Antigravity_Copilot_GUI",
-          "badge_enc": "Antigravity__Copilot__GUI",
-          "color": "FF2A2A",
-          "description": "A code editor with an offline AI copilot inside it.",
-          "visibility": "Private",
-          "saves": 11,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Antigravity_Copilot_GUI_V3",
-          "badge_label": "Antigravity_Copilot_GUI_V3",
-          "badge_enc": "Antigravity__Copilot__GUI__V3",
-          "color": "FF2A2A",
-          "description": "Version 3 of the Antigravity Copilot editor: an offline AI copilot inside a code editor.",
-          "visibility": "Private",
-          "saves": 11,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Complex_Agent_Slim",
-          "badge_label": "Complex_Agent_Slim",
-          "badge_enc": "Complex__Agent__Slim",
-          "color": "FF2A2A",
-          "description": "A slimmed-down build of the bot — the same idea in a lighter package.",
-          "visibility": "Private",
-          "saves": 6,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Paper_Doll_Walk",
-          "badge_label": "Paper_Doll_Walk",
-          "badge_enc": "Paper__Doll__Walk",
-          "color": "FF9F1C",
-          "description": "The human man paper doll, walking - a single page generated by the Model Editor from its own 3D paper GLB.",
-          "visibility": "Private",
-          "saves": 5,
-          "last_active": "November 15, 2026"
-        },
-        {
-          "repo": "Antigravity_Copilot_GUI_V4",
-          "badge_label": "Antigravity_Copilot_GUI_V4",
-          "badge_enc": "Antigravity__Copilot__GUI__V4",
-          "color": "FF2A2A",
-          "description": "Version 4 of the Antigravity Copilot editor: an offline AI copilot inside a code editor.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Complex_Agent_V14",
-          "badge_label": "Complex_Agent_V14",
-          "badge_enc": "Complex__Agent__V14",
-          "color": "FF2A2A",
-          "description": "A crew of AI models that run locally on your own computer, working in two windows: a chat window where you talk to Duke, who directs the work, and a second window…",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Complex_Agent_V15",
-          "badge_label": "Complex_Agent_V15",
-          "badge_enc": "Complex__Agent__V15",
-          "color": "FF2A2A",
-          "description": "Version 15 of the local multi-model crew: a chat window where you talk to Duke, who directs the work, and a second window scrolling the crew's activity.",
-          "visibility": "Private",
-          "saves": 2,
-          "last_active": "October 15, 2026"
-        },
-        {
-          "repo": "Model_Editor_Describe_It_Plugin",
-          "badge_label": "Model_Editor_Describe_It_Plugin",
-          "badge_enc": "Model__Editor__Describe__It__Plugin",
-          "color": "FF2A2A",
-          "description": "Third-party plugin for the 3D Model Editor: connects a local language model on the user's own device for describe-it model creation and edit-in-words.",
-          "visibility": "Private",
-          "saves": 1,
-          "last_active": "November 16, 2026"
-        }
-      ]
+     "repo": "Queue_Manager",
+     "badge_label": "Queue_Manager",
+     "badge_enc": "Queue__Manager",
+     "color": "76FF03",
+     "description": "The bookkeeper of the Ra work queue.",
+     "visibility": "Private",
+     "saves": 40,
+     "last_active": "November 27, 2026"
     },
     {
-      "name": "Public forks",
-      "projects": [
-        {
-          "repo": "llama.cpp",
-          "badge_label": "llama.cpp",
-          "badge_enc": "llama.cpp",
-          "color": "FF2A2A",
-          "description": "Public fork of the open-source C/C++ engine that runs large language models. It carries its full upstream history; my own changes ride upstream as pull requests.",
-          "visibility": "Public",
-          "saves": 12268,
-          "last_active": "November 10, 2026"
-        },
-        {
-          "repo": "matrix",
-          "badge_label": "matrix",
-          "badge_enc": "matrix",
-          "color": "FF9F1C",
-          "description": "Public fork of the web-based green code rain. Home of my pulse variant: many drops, flashing white heads, and one bright band sweeping down.",
-          "visibility": "Public",
-          "saves": 350,
-          "last_active": "November 10, 2026"
-        }
-      ]
+     "repo": "Duke_Beacon",
+     "badge_label": "Duke_Beacon",
+     "badge_enc": "Duke__Beacon",
+     "color": "FF2A2A",
+     "description": "A small resident that makes the laptop's state visible without the postbox, the listener, or the queue.",
+     "visibility": "Private",
+     "saves": 26,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Kevin_Live_Work",
+     "badge_label": "Kevin_Live_Work",
+     "badge_enc": "Kevin__Live__Work",
+     "color": "76FF03",
+     "description": "Kevin Live Work is Kevin the Operator's live work engine in Ra, My standing agent system: it censuses the estate, restarts stopped residents and watchers by name, and…",
+     "visibility": "Private",
+     "saves": 27,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Drive_Listener",
+     "badge_label": "Drive_Listener",
+     "badge_enc": "Drive__Listener",
+     "color": "76FF03",
+     "description": "The program that carries out commands on the laptop.",
+     "visibility": "Private",
+     "saves": 32,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Contract_Build_Pipeline",
+     "badge_label": "Contract_Build_Pipeline",
+     "badge_enc": "Contract__Build__Pipeline",
+     "color": "FFEA00",
+     "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
+     "visibility": "Private",
+     "saves": 20,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Duke_Postbox_Poller",
+     "badge_label": "Duke_Postbox_Poller",
+     "badge_enc": "Duke__Postbox__Poller",
+     "color": "FF2A2A",
+     "description": "the laptop's half of the postbox - the small two-way channel between the laptop and the outside.",
+     "visibility": "Private",
+     "saves": 18,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Server_Guard",
+     "badge_label": "Server_Guard",
+     "badge_enc": "Server__Guard",
+     "color": "76FF03",
+     "description": "Server Guard Version 2 - never-blocking model server guard: health + graphics-card residency + real generation probe.",
+     "visibility": "Private",
+     "saves": 18,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Close_Ra",
+     "badge_label": "Close_Ra",
+     "badge_enc": "Close__Ra",
+     "color": "FF2A2A",
+     "description": "Shuts the whole Ra system down in one click, in an order that sticks: watchers and revivers first so nothing restarts mid-close, then the queue, the windows, the seat…",
+     "visibility": "Private",
+     "saves": 16,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Matrix_Rain",
+     "badge_label": "Matrix_Rain",
+     "badge_enc": "Matrix__Rain",
+     "color": "FF9F1C",
+     "description": "The falling matrix rain the persona windows wear.",
+     "visibility": "Private",
+     "saves": 14,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Trash_Eraser",
+     "badge_label": "Trash_Eraser",
+     "badge_enc": "Trash__Eraser",
+     "color": "76FF03",
+     "description": "A small tool for clearing out trash files for good.",
+     "visibility": "Private",
+     "saves": 13,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Network_Watch",
+     "badge_label": "Network_Watch",
+     "badge_enc": "Network__Watch",
+     "color": "76FF03",
+     "description": "Watches the laptop's network in stages - the router, internet anchors, and name resolution - and reports when the network is truly down.",
+     "visibility": "Private",
+     "saves": 12,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "PC_Operator",
+     "badge_label": "PC_Operator",
+     "badge_enc": "PC__Operator",
+     "color": "FFEA00",
+     "description": "PC Operator Version 1 - Sarah's priority command operator for the laptop (priority queue, preemption, sentinels, WHY records).",
+     "visibility": "Private",
+     "saves": 10,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Standing_Loop_Watch",
+     "badge_label": "Standing_Loop_Watch",
+     "badge_enc": "Standing__Loop__Watch",
+     "color": "76FF03",
+     "description": "The watcher that keeps the Order Intake program alive, so orders from the builder are never missed.",
+     "visibility": "Private",
+     "saves": 12,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Sweep_Caller",
+     "badge_label": "Sweep_Caller",
+     "badge_enc": "Sweep__Caller",
+     "color": "76FF03",
+     "description": "Sweep Caller runs the standing start-what's-missing sweep once a minute.",
+     "visibility": "Private",
+     "saves": 9,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Tool_Dispatcher",
+     "badge_label": "Tool_Dispatcher",
+     "badge_enc": "Tool__Dispatcher",
+     "color": "76FF03",
+     "description": "Ra's single doorway for seat tools.",
+     "visibility": "Private",
+     "saves": 9,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Command_Server",
+     "badge_label": "Command_Server",
+     "badge_enc": "Command__Server",
+     "color": "76FF03",
+     "description": "the laptop's protected command door.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Crew_Program_Author",
+     "badge_label": "Crew_Program_Author",
+     "badge_enc": "Crew__Program__Author",
+     "color": "FFEA00",
+     "description": "The crew's program-writing pipeline: an order for a new program runs through the crew - Duke breaks it into steps, Ethan drafts the code, Sarah writes the final code…",
+     "visibility": "Private",
+     "saves": 9,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Drive_Stall_Watchdog",
+     "badge_label": "Drive_Stall_Watchdog",
+     "badge_enc": "Drive__Stall__Watchdog",
+     "color": "76FF03",
+     "description": "Drive Stall Watchdog watches the Google Drive sync leg on the PC and, when a stall appears that the first responder cannot clear, runs the recovery, records the…",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 8, 2026"
+    },
+    {
+     "repo": "Idle_Offload",
+     "badge_label": "Idle_Offload",
+     "badge_enc": "Idle__Offload",
+     "color": "76FF03",
+     "description": "Idle Offload keeps watch over the crew's local AI model servers and unloads any model that has sat idle past its limit, freeing graphics memory and system memory for…",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 8, 2026"
+    },
+    {
+     "repo": "Iris_Image_Inspect",
+     "badge_label": "Iris_Image_Inspect",
+     "badge_enc": "Iris__Image__Inspect",
+     "color": "C77DFF",
+     "description": "How Iris, the crew's Observer, looks at a finished picture.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Powershell_Gate",
+     "badge_label": "Powershell_Gate",
+     "badge_enc": "Powershell__Gate",
+     "color": "76FF03",
+     "description": "PowerShell Gate is the one shared door every program on the PC uses to start PowerShell: one start at a time, starts spaced at least ten seconds apart machine-wide,…",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 8, 2026"
+    },
+    {
+     "repo": "Crew_Personas",
+     "badge_label": "Crew_Personas",
+     "badge_enc": "Crew__Personas",
+     "color": "FF2A2A",
+     "description": "Holds the persona files of the Ra crew - the standing instructions each seat loads before it works.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Duke_Postbox",
+     "badge_label": "Duke_Postbox",
+     "badge_enc": "Duke__Postbox",
+     "color": "FF2A2A",
+     "description": "The Google Apps Script postbox Duke, the laptop, and Wolf speak through - store-and-forward mailboxes and the tunnel beacon.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Puppy_100_Proofs",
+     "badge_label": "Puppy_100_Proofs",
+     "badge_enc": "Puppy__100__Proofs",
+     "color": "00E5FF",
+     "description": "End-to-end proof drivers for the laptop independence list: questions, image orders, and world questions proven through the crew's own window.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Sweep",
+     "badge_label": "Sweep",
+     "badge_enc": "Sweep",
+     "color": "76FF03",
+     "description": "Sweep checks the standing list of programs that should be running on the PC and starts any that are missing, so a program that stopped quietly is running again within…",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Tool_Registry",
+     "badge_label": "Tool_Registry",
+     "badge_enc": "Tool__Registry",
+     "color": "FF2A2A",
+     "description": "The tool registry for Ra, My standing agent system: the one list every tool call is checked against - each tool's name, the program that runs it, its owner, its…",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Boot_Singleton",
+     "badge_label": "Boot_Singleton",
+     "badge_enc": "Boot__Singleton",
+     "color": "76FF03",
+     "description": "The singleness gate every Ra resident starts through: a claim of process number plus creation time, so a boot can never raise two of anything.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Health_Watch",
+     "badge_label": "Health_Watch",
+     "badge_enc": "Health__Watch",
+     "color": "76FF03",
+     "description": "Kevin the Operator's resident health monitor.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Queue_Guardian",
+     "badge_label": "Queue_Guardian",
+     "badge_enc": "Queue__Guardian",
+     "color": "76FF03",
+     "description": "A small resident that lives outside the queue and keeps exactly two programs alive - the Queue Bridge Keeper and the Queue Manager - across logouts, logins, and…",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Findings_Queue_Keeper",
+     "badge_label": "Findings_Queue_Keeper",
+     "badge_enc": "Findings__Queue__Keeper",
+     "color": "76FF03",
+     "description": "Findings Queue Keeper Version 1 - one store for every estate finding: sweep, fingerprint, gate, lessons ledger.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "Order_Seat_Server",
+     "badge_label": "Order_Seat_Server",
+     "badge_enc": "Order__Seat__Server",
+     "color": "76FF03",
+     "description": "Order Seat Server stands up one crew seat's model server (llama-server) on the computer: clears the seat's port, starts the server windowless with its output in the…",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 8, 2026"
+    },
+    {
+     "repo": "Outside_Helper",
+     "badge_label": "Outside_Helper",
+     "badge_enc": "Outside__Helper",
+     "color": "76FF03",
+     "description": "The Outside Helper: the black-box recorder and the guardian service that watch Ra from outside it, plus the one canonical copy of the shared cure text the seven…",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Sarah_Seal",
+     "badge_label": "Sarah_Seal",
+     "badge_enc": "Sarah__Seal",
+     "color": "FFEA00",
+     "description": "Sarah's keyed signature system for crew-written programs.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Screen_Watch",
+     "badge_label": "Screen_Watch",
+     "badge_enc": "Screen__Watch",
+     "color": "C77DFF",
+     "description": "The estate's screen watcher.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Degenerate_Output_Guard",
+     "badge_label": "Degenerate_Output_Guard",
+     "badge_enc": "Degenerate__Output__Guard",
+     "color": "76FF03",
+     "description": "Stops model output that degenerates into repetition loops - the failure that once flooded the persona windows with the same words hundreds of times.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Move_Synced_Programs_To_Pc_Home",
+     "badge_label": "Move_Synced_Programs_To_Pc_Home",
+     "badge_enc": "Move__Synced__Programs__To__Pc__Home",
+     "color": "76FF03",
+     "description": "Two-stage mover that moves the seven programs the laptop 100 item 80 census caught running from the synced programs home into the PC-only programs home, with checksum…",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Board_Keeper",
+     "badge_label": "Board_Keeper",
+     "badge_enc": "Board__Keeper",
+     "color": "FF2A2A",
+     "description": "Board Keeper Version 1: the one owner of the Progress Board's state file; reads dropped event files, keeps the stages, the feed, and the headline sentences true.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Crew_Chain_Keeper",
+     "badge_label": "Crew_Chain_Keeper",
+     "badge_enc": "Crew__Chain__Keeper",
+     "color": "76FF03",
+     "description": "Keeps the crew conversation moving without idle gaps.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Crew_Conversation",
+     "badge_label": "Crew_Conversation",
+     "badge_enc": "Crew__Conversation",
+     "color": "FF2A2A",
+     "description": "The crew conversation itself: the seats take their turns through a shared feed, and every message crosses a quality gate before it lands - looping or malformed text…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Crew_Job_Wrapper",
+     "badge_label": "Crew_Job_Wrapper",
+     "badge_enc": "Crew__Job__Wrapper",
+     "color": "76FF03",
+     "description": "The envelope that carries a crew job through the queue.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Crew_Pixel_Tracker",
+     "badge_label": "Crew_Pixel_Tracker",
+     "badge_enc": "Crew__Pixel__Tracker",
+     "color": "FF9F1C",
+     "description": "Turns the estate's finished work into a growing picture.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Crew_Pixel_Viewer",
+     "badge_label": "Crew_Pixel_Viewer",
+     "badge_enc": "Crew__Pixel__Viewer",
+     "color": "FF9F1C",
+     "description": "Crew Pixel Viewer Version 2: a small standalone window that shows the Crew Pixel Picture as the crew paints it, sized from the picture file's own dimensions.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Crew_Seat_Call",
+     "badge_label": "Crew_Seat_Call",
+     "badge_enc": "Crew__Seat__Call",
+     "color": "76FF03",
+     "description": "The small caller every Ra program uses to talk to one crew seat's local model.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Drive_Stall_Recovery",
+     "badge_label": "Drive_Stall_Recovery",
+     "badge_enc": "Drive__Stall__Recovery",
+     "color": "76FF03",
+     "description": "The recovery procedure for a stalled Google Drive sync, as a program.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Duke_Voice_TTS",
+     "badge_label": "Duke_Voice_TTS",
+     "badge_enc": "Duke__Voice__TTS",
+     "color": "FF9F1C",
+     "description": "Duke's voice as a program.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Duplicate_Watch",
+     "badge_label": "Duplicate_Watch",
+     "badge_enc": "Duplicate__Watch",
+     "color": "76FF03",
+     "description": "Duplicate Watch keeps a census of the helper programs running on the PC and reports any that are running more than once.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Estate_Housekeeper",
+     "badge_label": "Estate_Housekeeper",
+     "badge_enc": "Estate__Housekeeper",
+     "color": "76FF03",
+     "description": "One double-click run, made while the estate is fully stopped.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Estate_Organizer",
+     "badge_label": "Estate_Organizer",
+     "badge_enc": "Estate__Organizer",
+     "color": "76FF03",
+     "description": "Inventories the whole computer and tidies the programs folder.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Integrity_Watch_V1",
+     "badge_label": "Integrity_Watch_V1",
+     "badge_enc": "Integrity__Watch__V1",
+     "color": "00E5FF",
+     "description": "Integrity Watch Version 1 - continuous SHA-256 self-audit program for an artificial intelligence's own estate.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Kevin_Panel_Feed",
+     "badge_label": "Kevin_Panel_Feed",
+     "badge_enc": "Kevin__Panel__Feed",
+     "color": "76FF03",
+     "description": "Kevin Panel Feed Version 3: fills Kevin's pane in the Persona Windows face with plain factual lines assembled from the estate's own instrument readings, plus a…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Local_Duke_Window",
+     "badge_label": "Local_Duke_Window",
+     "badge_enc": "Local__Duke__Window",
+     "color": "FF2A2A",
+     "description": "My typing window to the local Duke seat.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Loop_Walls",
+     "badge_label": "Loop_Walls",
+     "badge_enc": "Loop__Walls",
+     "color": "FF2A2A",
+     "description": "The two walls every crew message crosses.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Order_Seat_Forward",
+     "badge_label": "Order_Seat_Forward",
+     "badge_enc": "Order__Seat__Forward",
+     "color": "76FF03",
+     "description": "Order Seat Forward Version 1: starts one seat's Seat Forwarder and proves the whole partner path to the seat's model with a real proof request, recorded in a receipt.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Persona_Window",
+     "badge_label": "Persona_Window",
+     "badge_enc": "Persona__Window",
+     "color": "FF2A2A",
+     "description": "One window for one persona.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Postbox_Freight_Send",
+     "badge_label": "Postbox_Freight_Send",
+     "badge_enc": "Postbox__Freight__Send",
+     "color": "FF2A2A",
+     "description": "Sends one file from the laptop through the Apps Script mailbox as base64 freight: a manifest message (name, byte count, hash, chunk count) followed by numbered chunk…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Postbox_Mailbox_Repair",
+     "badge_label": "Postbox_Mailbox_Repair",
+     "badge_enc": "Postbox__Mailbox__Repair",
+     "color": "FF2A2A",
+     "description": "The repair tool for a jammed postbox.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Queue_Bridge_Keeper",
+     "badge_label": "Queue_Bridge_Keeper",
+     "badge_enc": "Queue__Bridge__Keeper",
+     "color": "76FF03",
+     "description": "The ferry between the synced queue inbox and the Queue Manager's own home on the laptop.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Queue_File_Job",
+     "badge_label": "Queue_File_Job",
+     "badge_enc": "Queue__File__Job",
+     "color": "76FF03",
+     "description": "The small tool that files a job into the Ra queue.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Ra_Self_Check",
+     "badge_label": "Ra_Self_Check",
+     "badge_enc": "Ra__Self__Check",
+     "color": "76FF03",
+     "description": "Ra's standing self-check.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Resource_Watchdog",
+     "badge_label": "Resource_Watchdog",
+     "badge_enc": "Resource__Watchdog",
+     "color": "76FF03",
+     "description": "Resource Watchdog Version 1: the watcher of the watcher; checks the Resource Manager's heartbeat and restarts the Resource Manager, with a written claim receipt, when…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Seat_Forwarder",
+     "badge_label": "Seat_Forwarder",
+     "badge_enc": "Seat__Forwarder",
+     "color": "76FF03",
+     "description": "Gives a second seat its own address onto a shared model server.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Start_Estate",
+     "badge_label": "Start_Estate",
+     "badge_enc": "Start__Estate",
+     "color": "FF2A2A",
+     "description": "The estate's starter: one double-click runs the Estate Starter program, which brings the whole team up on the PC.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Stop_Estate",
+     "badge_label": "Stop_Estate",
+     "badge_enc": "Stop__Estate",
+     "color": "FF2A2A",
+     "description": "Stops the whole estate and holds it down.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Tunnel_Guardian",
+     "badge_label": "Tunnel_Guardian",
+     "badge_enc": "Tunnel__Guardian",
+     "color": "76FF03",
+     "description": "The resident guardian of the laptop's three communication legs - the postbox poller, the Drive listener, and the tunnel.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Tunnel_Verdict_Beacon",
+     "badge_label": "Tunnel_Verdict_Beacon",
+     "badge_enc": "Tunnel__Verdict__Beacon",
+     "color": "FF2A2A",
+     "description": "The verdict mathematics of the tunnel estate.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Watchdog_Supervisor",
+     "badge_label": "Watchdog_Supervisor",
+     "badge_enc": "Watchdog__Supervisor",
+     "color": "76FF03",
+     "description": "The supervisor over the Drive Stall Watchdog - no guard sleeps unwatched.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Watch_Engine",
+     "badge_label": "Watch_Engine",
+     "badge_enc": "Watch__Engine",
+     "color": "76FF03",
+     "description": "Watches the work engine for real progress.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Duke_Pen",
+     "badge_label": "Duke_Pen",
+     "badge_enc": "Duke__Pen",
+     "color": "FF2A2A",
+     "description": "Duke Pen - the paper Duke and Ra the Sun living on the Windows desktop.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Xubuntu_Cluster_Node",
+     "badge_label": "Xubuntu_Cluster_Node",
+     "badge_enc": "Xubuntu__Cluster__Node",
+     "color": "76FF03",
+     "description": "Xubuntu Cluster Node - turns an Xubuntu machine into a compute node that takes jobs over the local network.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Autostart_Reproof",
+     "badge_label": "Autostart_Reproof",
+     "badge_enc": "Autostart__Reproof",
+     "color": "00E5FF",
+     "description": "Instrument that proves Ra returned by login autostart after a real reboot (the laptop 100 item 19).",
+     "visibility": "Private",
+     "saves": 1,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Face_Stand_Check",
+     "badge_label": "Face_Stand_Check",
+     "badge_enc": "Face__Stand__Check",
+     "color": "00E5FF",
+     "description": "Watcher that proves the Beacon reads FACE 1 OF 1 across a full day of status files (the laptop 100 item 26).",
+     "visibility": "Private",
+     "saves": 1,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Seat_Terminal_Proof",
+     "badge_label": "Seat_Terminal_Proof",
+     "badge_enc": "Seat__Terminal__Proof",
+     "color": "00E5FF",
+     "description": "Watcher that proves a seat server starts on demand with no server terminal window (the laptop 100 item 25).",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 19, 2026"
     }
-  ],
-  "board": {
-    "org": "DirectDesk",
-    "tagline": "One programmer, an AI crew of his own making, and the tools they build together",
-    "step": "The independence work",
-    "step_name": "In progress",
-    "website": "directdesk.net",
-    "lines": [
-      {
-        "name": "Ra - the local AI crew",
-        "blurb": "A standing team of AI agents on one local machine, writing its own programs.",
-        "status": "Live and running",
-        "pct": null
-      },
-      {
-        "name": "Ra - Android companion",
-        "blurb": "The crew's phone companion: talk to the team from anywhere.",
-        "status": "New version in build",
-        "pct": null
-      },
-      {
-        "name": "DirectDesk Tools",
-        "blurb": "A fleet of single-purpose tools, built and maintained by the crew.",
-        "status": "Tool layer live",
-        "pct": null
-      },
-      {
-        "estate": true,
-        "name": "The whole estate",
-        "pct": null
-      }
-    ],
-    "crew": [
-      {
-        "name": "Duke",
-        "color": "#FF2A2A"
-      },
-      {
-        "name": "Sarah",
-        "color": "#FFEA00"
-      },
-      {
-        "name": "Ethan",
-        "color": "#00E5FF"
-      },
-      {
-        "name": "Kevin",
-        "color": "#76FF03"
-      },
-      {
-        "name": "Maya",
-        "color": "#FF9F1C"
-      },
-      {
-        "name": "Iris",
-        "color": "#C77DFF"
-      }
-    ]
+   ]
   },
+  {
+   "name": "Memory",
+   "projects": [
+    {
+     "repo": "DirectDesk_Offline_Memory",
+     "badge_label": "DirectDesk_Offline_Memory",
+     "badge_enc": "DirectDesk__Offline__Memory",
+     "color": "FF2A2A",
+     "description": "My crew's one living memory: a single private store every seat reads and writes.",
+     "visibility": "Private",
+     "saves": 225,
+     "last_active": "November 21, 2026"
+    },
+    {
+     "repo": "Persona_Memory",
+     "badge_label": "Persona_Memory",
+     "badge_enc": "Persona__Memory",
+     "color": "FF2A2A",
+     "description": "Persona Memory Version 1 - per-persona memory stores for Duke, Ethan, Maya and Sarah (SQLite FTS5 + sqlite-vec, mem0 write gate).",
+     "visibility": "Private",
+     "saves": 17,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Memory_Compiler",
+     "badge_label": "Memory_Compiler",
+     "badge_enc": "Memory__Compiler",
+     "color": "FF2A2A",
+     "description": "A tool that packs everything the AI helpers know into tidy bundles they can read and learn from.",
+     "visibility": "Private",
+     "saves": 14,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Fetch_Knowledge",
+     "badge_label": "Fetch_Knowledge",
+     "badge_enc": "Fetch__Knowledge",
+     "color": "FF2A2A",
+     "description": "The crew's internet reading tool.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Memory_Compiler_V1",
+     "badge_label": "Memory_Compiler_V1",
+     "badge_enc": "Memory__Compiler__V1",
+     "color": "FF2A2A",
+     "description": "Compiles the estate's memory files into usable packs.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Memory_Compiler_V2",
+     "badge_label": "Memory_Compiler_V2",
+     "badge_enc": "Memory__Compiler__V2",
+     "color": "FF2A2A",
+     "description": "Version 2 of the Memory Compiler.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    }
+   ]
+  },
+  {
+   "name": "DirectDesk business",
+   "projects": [
+    {
+     "repo": "DirectDesk_Tools",
+     "badge_label": "DirectDesk_Tools",
+     "badge_enc": "DirectDesk__Tools",
+     "color": "FF2A2A",
+     "description": "The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from.",
+     "visibility": "Private",
+     "saves": 2493,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "d9rectdesk",
+     "badge_label": "d9rectdesk",
+     "badge_enc": "d9rectdesk",
+     "color": "FF2A2A",
+     "description": "This public profile page, its self-updating board, and its sponsor setup.",
+     "visibility": "Public",
+     "saves": 116,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Webchat_V2",
+     "badge_label": "Webchat_V2",
+     "badge_enc": "Webchat__V2",
+     "color": "FF2A2A",
+     "description": "website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen).",
+     "visibility": "Private",
+     "saves": 45,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "directdesk-voice",
+     "badge_label": "directdesk-voice",
+     "badge_enc": "directdesk--voice",
+     "color": "FF2A2A",
+     "description": "DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use).",
+     "visibility": "Private",
+     "saves": 32,
+     "last_active": "October 8, 2026"
+    },
+    {
+     "repo": "Webchat_V3",
+     "badge_label": "Webchat_V3",
+     "badge_enc": "Webchat__V3",
+     "color": "FF2A2A",
+     "description": "clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble.",
+     "visibility": "Private",
+     "saves": 29,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "DirectDesk_Webchat_Agent",
+     "badge_label": "DirectDesk_Webchat_Agent",
+     "badge_enc": "DirectDesk__Webchat__Agent",
+     "color": "FF2A2A",
+     "description": "DirectDesk Webchat Agent — an embeddable website chat that runs a small Gemma model in the visitor's browser and answers from a SQLite database of DirectDesk facts.",
+     "visibility": "Private",
+     "saves": 31,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Webchat",
+     "badge_label": "Webchat",
+     "badge_enc": "Webchat",
+     "color": "FF2A2A",
+     "description": "DirectDesk standalone website chat bubble - its own exe, local model, facts-file trained, visitor-walled.",
+     "visibility": "Private",
+     "saves": 23,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "directdesk-spec",
+     "badge_label": "directdesk-spec",
+     "badge_enc": "directdesk--spec",
+     "color": "FF2A2A",
+     "description": "All specifications — the main app spec, the webchat spec, the feature list, research, and templates.",
+     "visibility": "Private",
+     "saves": 13,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": ".github",
+     "badge_label": ".github",
+     "badge_enc": ".github",
+     "color": "FF2A2A",
+     "description": "Account-level setup for this profile: the sponsor button and profile configuration.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "directdesk-toolbox-core",
+     "badge_label": "directdesk-toolbox-core",
+     "badge_enc": "directdesk--toolbox--core",
+     "color": "FF2A2A",
+     "description": "The offline agent core — plain-language request in, correct tool selected and run, result out.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "October 12, 2026"
+    },
+    {
+     "repo": "directdesk-tool-arg-validator",
+     "badge_label": "directdesk-tool-arg-validator",
+     "badge_enc": "directdesk--tool--arg--validator",
+     "color": "FF2A2A",
+     "description": "Validate and coerce kwargs against a tool manifest schema.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "directdesk-tool-cycle-finder",
+     "badge_label": "directdesk-tool-cycle-finder",
+     "badge_enc": "directdesk--tool--cycle--finder",
+     "color": "FF2A2A",
+     "description": "DFS cycle detection on an adjacency dict — zero dependencies.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "directdesk-tool-json-extractor",
+     "badge_label": "directdesk-tool-json-extractor",
+     "badge_enc": "directdesk--tool--json--extractor",
+     "color": "FF2A2A",
+     "description": "Extract a JSON object from messy LLM output.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Maya_Media_Render",
+     "badge_label": "Maya_Media_Render",
+     "badge_enc": "Maya__Media__Render",
+     "color": "FF9F1C",
+     "description": "The picture-making program under Maya, who owns all media.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Solomon_Order_Intake",
+     "badge_label": "Solomon_Order_Intake",
+     "badge_enc": "Solomon__Order__Intake",
+     "color": "FF2A2A",
+     "description": "Lets the builder give orders to the crew in his own words.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Maya_Silence",
+     "badge_label": "Maya_Silence",
+     "badge_enc": "Maya__Silence",
+     "color": "FF9F1C",
+     "description": "Maya's standing reports on what the crew is doing.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "directdesk-suspended-work",
+     "badge_label": "directdesk-suspended-work",
+     "badge_enc": "directdesk--suspended--work",
+     "color": "FF2A2A",
+     "description": "Suspended DirectDesk Tools work — backup of in-flight tasks with resume instructions.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 10, 2026"
+    }
+   ]
+  },
+  {
+   "name": "Tools and utilities",
+   "projects": [
+    {
+     "repo": "Sudo_V1",
+     "badge_label": "Sudo_V1",
+     "badge_enc": "Sudo__V1",
+     "color": "FFEA00",
+     "description": "Sudo Service Version 1 - Sarah-gated admin escalation for the operating set.",
+     "visibility": "Private",
+     "saves": 29,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Web_Chat",
+     "badge_label": "Web_Chat",
+     "badge_enc": "Web__Chat",
+     "color": "FF2A2A",
+     "description": "A chat window for a website.",
+     "visibility": "Private",
+     "saves": 16,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Model_Workshop",
+     "badge_label": "Model_Workshop",
+     "badge_enc": "Model__Workshop",
+     "color": "76FF03",
+     "description": "The workshop for AI model files — where models are checked, prepared, and kept in order.",
+     "visibility": "Private",
+     "saves": 14,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Achievements_Log",
+     "badge_label": "Achievements_Log",
+     "badge_enc": "Achievements__Log",
+     "color": "FF2A2A",
+     "description": "The estate's honours list: the running log of instrument-proven achievements.",
+     "visibility": "Private",
+     "saves": 13,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "Desktop_Pet",
+     "badge_label": "Desktop_Pet",
+     "badge_enc": "Desktop__Pet",
+     "color": "FF2A2A",
+     "description": "A small pet that lives on the computer screen and keeps company while I work.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "GitHub_Sync",
+     "badge_label": "GitHub_Sync",
+     "badge_enc": "GitHub__Sync",
+     "color": "76FF03",
+     "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Killswitch",
+     "badge_label": "Killswitch",
+     "badge_enc": "Killswitch",
+     "color": "76FF03",
+     "description": "The estate Killswitch Version 1 - one action closes all AI background activity in order.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Toolbox",
+     "badge_label": "Toolbox",
+     "badge_enc": "Toolbox",
+     "color": "FF2A2A",
+     "description": "My box of small tools — each one does a single job.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Control_Terminal",
+     "badge_label": "Control_Terminal",
+     "badge_enc": "Control__Terminal",
+     "color": "FF2A2A",
+     "description": "Control Terminal (Local Duke Window) - My input terminal: Killswitch panel, Clean Slate, Start, commander dialogue, fast lane.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Video_Gen",
+     "badge_label": "Video_Gen",
+     "badge_enc": "Video__Gen",
+     "color": "FF9F1C",
+     "description": "The estate's video maker.",
+     "visibility": "Private",
+     "saves": 7,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Voice_Player",
+     "badge_label": "Voice_Player",
+     "badge_enc": "Voice__Player",
+     "color": "FF9F1C",
+     "description": "The laptop's single voice queue: everything spoken on My PC goes through it in arrival order, nothing talking over anything.",
+     "visibility": "Private",
+     "saves": 8,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Payload_Builder",
+     "badge_label": "Payload_Builder",
+     "badge_enc": "Payload__Builder",
+     "color": "FFEA00",
+     "description": "Payload Builder Version 1 - the only sanctioned command assembler for the Drive loop, with result checking.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "Start_Whats_Missing",
+     "badge_label": "Start_Whats_Missing",
+     "badge_enc": "Start__Whats__Missing",
+     "color": "76FF03",
+     "description": "The sweep that keeps the estate complete.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Sync_Scheduler",
+     "badge_label": "Sync_Scheduler",
+     "badge_enc": "Sync__Scheduler",
+     "color": "76FF03",
+     "description": "Sync Scheduler Version 1 - staged local mover flushing the Drive loop lanes every 5 seconds, commands first.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "System_Logger_V1",
+     "badge_label": "System_Logger_V1",
+     "badge_enc": "System__Logger__V1",
+     "color": "76FF03",
+     "description": "System Logger Version 1 - frozen installed build (estate tool).",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "Text_Layer",
+     "badge_label": "Text_Layer",
+     "badge_enc": "Text__Layer",
+     "color": "FF9F1C",
+     "description": "Puts true words and numbers onto pictures.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Worker_Ladder",
+     "badge_label": "Worker_Ladder",
+     "badge_enc": "Worker__Ladder",
+     "color": "00E5FF",
+     "description": "A test rig that answers one question: how many small models can work at once? It runs pairs of model servers side by side through simultaneous generation, load/unload…",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Offline_Patch_Kit_V1",
+     "badge_label": "Offline_Patch_Kit_V1",
+     "badge_enc": "Offline__Patch__Kit__V1",
+     "color": "FFEA00",
+     "description": "Offline Patch Kit Version 1 - review gate and turn machinery for the local crew.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "Source_Auditor",
+     "badge_label": "Source_Auditor",
+     "badge_enc": "Source__Auditor",
+     "color": "00E5FF",
+     "description": "Consolidated home created 2026-11-09 in the GitHub cleanup the builder ordered.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 9, 2026"
+    },
+    {
+     "repo": "System_Logger_V2",
+     "badge_label": "System_Logger_V2",
+     "badge_enc": "System__Logger__V2",
+     "color": "76FF03",
+     "description": "System Logger Version 2 - full diagnostics + brains feed (estate tool).",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "October 22, 2026"
+    },
+    {
+     "repo": "Window_Keeper",
+     "badge_label": "Window_Keeper",
+     "badge_enc": "Window__Keeper",
+     "color": "76FF03",
+     "description": "Keeps the estate's relaunch windows alive: the keeper censuses the five windows every 30 seconds and revives any that died on their own.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Conversation_Organizer",
+     "badge_label": "Conversation_Organizer",
+     "badge_enc": "Conversation__Organizer",
+     "color": "FF2A2A",
+     "description": "Runs the crew's conversation cycles.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Pc_Home_Compare",
+     "badge_label": "Pc_Home_Compare",
+     "badge_enc": "Pc__Home__Compare",
+     "color": "00E5FF",
+     "description": "Program that proves every live program runs from the PC-only programs home by comparing the two program lists and censusing live processes (the laptop 100 item 80).",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Self_Correct",
+     "badge_label": "Self_Correct",
+     "badge_enc": "Self__Correct",
+     "color": "FFEA00",
+     "description": "A checker that reads code, finds mistakes, and suggests fixes — it never changes anything on its own.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Skeletons",
+     "badge_label": "Skeletons",
+     "badge_enc": "Skeletons",
+     "color": "FFEA00",
+     "description": "The starting frames: one good example of every kind of file, so new programs begin from something that already works.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Solution_Scan",
+     "badge_label": "Solution_Scan",
+     "badge_enc": "Solution__Scan",
+     "color": "FFEA00",
+     "description": "Scans open-source project code for working solutions to the estate's standing problems and digests where each mechanism lives.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "November 23, 2026"
+    },
+    {
+     "repo": "Web_Pet",
+     "badge_label": "Web_Pet",
+     "badge_enc": "Web__Pet",
+     "color": "FF2A2A",
+     "description": "The website chat with the animated pet built in — the pet dances and reacts while visitors chat.",
+     "visibility": "Private",
+     "saves": 4,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Conversation_Stitcher",
+     "badge_label": "Conversation_Stitcher",
+     "badge_enc": "Conversation__Stitcher",
+     "color": "FF9F1C",
+     "description": "Turns the crew's stitched conversation into sound.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Count_Files",
+     "badge_label": "Count_Files",
+     "badge_enc": "Count__Files",
+     "color": "FF2A2A",
+     "description": "Count Files is a small utility that counts the files in a folder and reports the total.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Feed_Post",
+     "badge_label": "Feed_Post",
+     "badge_enc": "Feed__Post",
+     "color": "FF2A2A",
+     "description": "Posts one line into the crew conversation feed.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Fetch_Model",
+     "badge_label": "Fetch_Model",
+     "badge_enc": "Fetch__Model",
+     "color": "76FF03",
+     "description": "Gets a model file from Hugging Face into its proper home on My PC.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 5, 2026"
+    },
+    {
+     "repo": "File_Manager",
+     "badge_label": "File_Manager",
+     "badge_enc": "File__Manager",
+     "color": "76FF03",
+     "description": "Carries out file-management jobs on the PC.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Fix_Runtime",
+     "badge_label": "Fix_Runtime",
+     "badge_enc": "Fix__Runtime",
+     "color": "FFEA00",
+     "description": "Repairs the runtime layer of the estate's case-flip corruption: letter-case flips in the names after a dot (like os.envIron for os.environ) that compile cleanly and…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 5, 2026"
+    },
+    {
+     "repo": "Fix_Syntax",
+     "badge_label": "Fix_Syntax",
+     "badge_enc": "Fix__Syntax",
+     "color": "FFEA00",
+     "description": "Repairs single-letter case flips in the estate's Python files - flipped keywords, builtin names, and escape letters inside strings - then compile-checks every file…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 5, 2026"
+    },
+    {
+     "repo": "Kokoro_Render",
+     "badge_label": "Kokoro_Render",
+     "badge_enc": "Kokoro__Render",
+     "color": "FF9F1C",
+     "description": "Renders one text file to one spoken audio file with the Kokoro-82M text-to-speech model.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Model_Call",
+     "badge_label": "Model_Call",
+     "badge_enc": "Model__Call",
+     "color": "76FF03",
+     "description": "Runs one question against one model and prints the answer with its receipt.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Model_Park",
+     "badge_label": "Model_Park",
+     "badge_enc": "Model__Park",
+     "color": "76FF03",
+     "description": "Frees the graphics card on demand.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 5, 2026"
+    },
+    {
+     "repo": "Move_All_Models",
+     "badge_label": "Move_All_Models",
+     "badge_enc": "Move__All__Models",
+     "color": "76FF03",
+     "description": "The model consolidation run: it moves every AI model into one single home folder, renames that folder under the naming law, and sweeps every reference to the old…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 5, 2026"
+    },
+    {
+     "repo": "Order_Image_Gen",
+     "badge_label": "Order_Image_Gen",
+     "badge_enc": "Order__Image__Gen",
+     "color": "FF9F1C",
+     "description": "The intake's image-order runner.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Qrcodegen",
+     "badge_label": "Qrcodegen",
+     "badge_enc": "Qrcodegen",
+     "color": "FF2A2A",
+     "description": "A QR code generator library in Python (the Nayuki library) carried for the estate's programs, so anything that needs a QR code can make one locally.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Resource_Manager",
+     "badge_label": "Resource_Manager",
+     "badge_enc": "Resource__Manager",
+     "color": "76FF03",
+     "description": "The standing resource manager for the whole device, built after a freeze locked the machine.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "System_Logger",
+     "badge_label": "System_Logger",
+     "badge_enc": "System__Logger",
+     "color": "76FF03",
+     "description": "The system logger for the laptop.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Tool_Forge",
+     "badge_label": "Tool_Forge",
+     "badge_enc": "Tool__Forge",
+     "color": "FFEA00",
+     "description": "Tool Forge is the crew's tool builder.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 7, 2026"
+    },
+    {
+     "repo": "Web_Fetch",
+     "badge_label": "Web_Fetch",
+     "badge_enc": "Web__Fetch",
+     "color": "FF2A2A",
+     "description": "The crew's internet research tool.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Web_Search",
+     "badge_label": "Web_Search",
+     "badge_enc": "Web__Search",
+     "color": "FF2A2A",
+     "description": "Gives the local models a way to search the web.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Wedge_Cut",
+     "badge_label": "Wedge_Cut",
+     "badge_enc": "Wedge__Cut",
+     "color": "76FF03",
+     "description": "Cuts one wedged Drive Listener command loose without touching any resident.",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 4, 2026"
+    },
+    {
+     "repo": "Black_Box_Recorder",
+     "badge_label": "Black_Box_Recorder",
+     "badge_enc": "Black__Box__Recorder",
+     "color": "76FF03",
+     "description": "the laptop's flight recorder: a five-second snapshot of every program, the graphics card, power, sessions, and Windows errors into a local ring file, with the minutes…",
+     "visibility": "Private",
+     "saves": 3,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "Self_Correct_V1",
+     "badge_label": "Self_Correct_V1",
+     "badge_enc": "Self__Correct__V1",
+     "color": "FFEA00",
+     "description": "A fast offline self-audit engine an AI runs against work it is about to call done.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Online_Lookup",
+     "badge_label": "Online_Lookup",
+     "badge_enc": "Online__Lookup",
+     "color": "76FF03",
+     "description": "Online Lookup - the laptop-side worker for Commander online lookup: searches and fetches on the machine's own internet and hands the pages' text to a…",
+     "visibility": "Private",
+     "saves": 1,
+     "last_active": "November 10, 2026"
+    }
+   ]
+  },
+  {
+   "name": "Other builds",
+   "projects": [
+    {
+     "repo": "Antigravity_Copilot",
+     "badge_label": "Antigravity_Copilot",
+     "badge_enc": "Antigravity__Copilot",
+     "color": "FF2A2A",
+     "description": "My offline copilot: an AI helper whose memory is plain files, so any AI model can pick up where the last one left off.",
+     "visibility": "Private",
+     "saves": 216,
+     "last_active": "October 17, 2026"
+    },
+    {
+     "repo": "3D_Model_Editor",
+     "badge_label": "3D_Model_Editor",
+     "badge_enc": "3D__Model__Editor",
+     "color": "FF2A2A",
+     "description": "A 3D model editor and rigging tool that runs in the browser: place and name rig points, face their forward arrows, sculpt and paint the model, test…",
+     "visibility": "Public",
+     "saves": 217,
+     "last_active": "November 27, 2026"
+    },
+    {
+     "repo": "Antigravity_Copilot_CMD",
+     "badge_label": "Antigravity_Copilot_CMD",
+     "badge_enc": "Antigravity__Copilot__CMD",
+     "color": "FF2A2A",
+     "description": "Antigravity Copilot - command-line single-agent AI.",
+     "visibility": "Private",
+     "saves": 137,
+     "last_active": "October 17, 2026"
+    },
+    {
+     "repo": "Si_Scientist",
+     "badge_label": "Si_Scientist",
+     "badge_enc": "Si__Scientist",
+     "color": "FF2A2A",
+     "description": "A standalone Android science application. What it studies stays under wraps until it is ready.",
+     "visibility": "Private",
+     "saves": 59,
+     "last_active": "October 20, 2026"
+    },
+    {
+     "repo": "Complex_Agent",
+     "badge_label": "Complex_Agent",
+     "badge_enc": "Complex__Agent",
+     "color": "FF2A2A",
+     "description": "A team of AI helpers in one program — several bots work together on what you ask, on My own computer.",
+     "visibility": "Private",
+     "saves": 30,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Simple_Bot_V3",
+     "badge_label": "Simple_Bot_V3",
+     "badge_enc": "Simple__Bot__V3",
+     "color": "FF2A2A",
+     "description": "a crew of bots - one controller/front bot pending input, tasked worker bots in their own processes, mirror council, bot-to-bot messages, shared data work.",
+     "visibility": "Private",
+     "saves": 27,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Simple_Bot",
+     "badge_label": "Simple_Bot",
+     "badge_enc": "Simple__Bot",
+     "color": "FF2A2A",
+     "description": "A single offline chatbot that runs on My computer and answers from its own knowledge files — no internet needed.",
+     "visibility": "Private",
+     "saves": 21,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Simple_Bot_V2",
+     "badge_label": "Simple_Bot_V2",
+     "badge_enc": "Simple__Bot__V2",
+     "color": "FF2A2A",
+     "description": "first ran on the owner's PC + logging-law heartbeat + honest model step + quiet console.",
+     "visibility": "Private",
+     "saves": 18,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Antigravity_Copilot_GUI",
+     "badge_label": "Antigravity_Copilot_GUI",
+     "badge_enc": "Antigravity__Copilot__GUI",
+     "color": "FF2A2A",
+     "description": "A code editor with an offline AI copilot inside it.",
+     "visibility": "Private",
+     "saves": 11,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Antigravity_Copilot_GUI_V3",
+     "badge_label": "Antigravity_Copilot_GUI_V3",
+     "badge_enc": "Antigravity__Copilot__GUI__V3",
+     "color": "FF2A2A",
+     "description": "Version 3 of the Antigravity Copilot editor: an offline AI copilot inside a code editor.",
+     "visibility": "Private",
+     "saves": 11,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Complex_Agent_Slim",
+     "badge_label": "Complex_Agent_Slim",
+     "badge_enc": "Complex__Agent__Slim",
+     "color": "FF2A2A",
+     "description": "A slimmed-down build of the bot — the same idea in a lighter package.",
+     "visibility": "Private",
+     "saves": 6,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Paper_Doll_Walk",
+     "badge_label": "Paper_Doll_Walk",
+     "badge_enc": "Paper__Doll__Walk",
+     "color": "FF9F1C",
+     "description": "The human man paper doll, walking - a single page generated by the Model Editor from its own 3D paper GLB.",
+     "visibility": "Private",
+     "saves": 5,
+     "last_active": "November 15, 2026"
+    },
+    {
+     "repo": "Antigravity_Copilot_GUI_V4",
+     "badge_label": "Antigravity_Copilot_GUI_V4",
+     "badge_enc": "Antigravity__Copilot__GUI__V4",
+     "color": "FF2A2A",
+     "description": "Version 4 of the Antigravity Copilot editor: an offline AI copilot inside a code editor.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Complex_Agent_V14",
+     "badge_label": "Complex_Agent_V14",
+     "badge_enc": "Complex__Agent__V14",
+     "color": "FF2A2A",
+     "description": "A crew of AI models that run locally on your own computer, working in two windows: a chat window where you talk to Duke, who directs the work, and a second window…",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Complex_Agent_V15",
+     "badge_label": "Complex_Agent_V15",
+     "badge_enc": "Complex__Agent__V15",
+     "color": "FF2A2A",
+     "description": "Version 15 of the local multi-model crew: a chat window where you talk to Duke, who directs the work, and a second window scrolling the crew's activity.",
+     "visibility": "Private",
+     "saves": 2,
+     "last_active": "October 15, 2026"
+    },
+    {
+     "repo": "Model_Editor_Describe_It_Plugin",
+     "badge_label": "Model_Editor_Describe_It_Plugin",
+     "badge_enc": "Model__Editor__Describe__It__Plugin",
+     "color": "FF2A2A",
+     "description": "Third-party plugin for the 3D Model Editor: connects a local language model on the user's own device for describe-it model creation and edit-in-words.",
+     "visibility": "Private",
+     "saves": 1,
+     "last_active": "November 16, 2026"
+    }
+   ]
+  },
+  {
+   "name": "Public forks",
+   "projects": [
+    {
+     "repo": "llama.cpp",
+     "badge_label": "llama.cpp",
+     "badge_enc": "llama.cpp",
+     "color": "FF2A2A",
+     "description": "Public fork of the open-source C/C++ engine that runs large language models. It carries its full upstream history; my own changes ride upstream as pull requests.",
+     "visibility": "Public",
+     "saves": 12268,
+     "last_active": "November 10, 2026"
+    },
+    {
+     "repo": "matrix",
+     "badge_label": "matrix",
+     "badge_enc": "matrix",
+     "color": "FF9F1C",
+     "description": "Public fork of the web-based green code rain. Home of my pulse variant: many drops, flashing white heads, and one bright band sweeping down.",
+     "visibility": "Public",
+     "saves": 350,
+     "last_active": "November 10, 2026"
+    }
+   ]
+  }
+ ],
+ "board": {
+  "org": "DirectDesk",
+  "tagline": "One programmer, an AI crew of his own making, and the tools they build together",
+  "step": "The independence work",
+  "step_name": "In progress",
+  "website": "directdesk.net",
+  "lines": [
+   {
+    "name": "Ra - the local AI crew",
+    "blurb": "A standing team of AI agents on one local machine, writing its own programs.",
+    "status": "Live and running",
+    "pct": null
+   },
+   {
+    "name": "Ra - Android companion",
+    "blurb": "The crew's phone companion: talk to the team from anywhere.",
+    "status": "New version in build",
+    "pct": null
+   },
+   {
+    "name": "DirectDesk Tools",
+    "blurb": "A fleet of single-purpose tools, built and maintained by the crew.",
+    "status": "Tool layer live",
+    "pct": null
+   },
+   {
+    "estate": true,
+    "name": "The whole estate",
+    "pct": null
+   }
+  ],
   "crew": [
-    {
-      "name": "Duke",
-      "role": "Manager",
-      "color": "FF2A2A",
-      "blurb": [
-        "He plans the work, hands it to the right seat, and checks",
-        "every result himself before it counts."
-      ],
-      "models_lead": "His models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "called in only when a task needs it"
-        },
-        {
-          "name": "HERETIC E4B Q8_0",
-          "size": "8 GB",
-          "tier": "pair",
-          "note": "his first seat engine, restored to his roster by Solomon's word"
-        },
-        {
-          "name": "Qwen3-4B-Thinking-2507",
-          "size": "2.5 GB",
-          "tier": "together",
-          "note": "his everyday model — the small one he answers with first, loaded beside the other models"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung — his fallback"
-        }
-      ],
-      "note": "He can also respond through Muse Wonder in the cloud — 2T in Memory — one of the models he answers with, never his standing model, and never loaded on the machine."
-    },
-    {
-      "name": "Sarah",
-      "role": "Programmer",
-      "color": "FFEA00",
-      "blurb": [
-        "She writes the final code the crew ships, and signs it —",
-        "her keyed signature rides on her work, so anything she has",
-        "sealed is provably hers and untouched."
-      ],
-      "models_lead": "Her models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "she starts with it on a specific ask, and it makes the second pass over her code"
-        },
-        {
-          "name": "Qwen2.5-Coder-14B Abliterated",
-          "size": "9.0 GB",
-          "tier": "pair",
-          "note": "her standing seat model — the first pass on code"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung every seat starts from"
-        }
-      ],
-      "note": null
-    },
-    {
-      "name": "Ethan",
-      "role": "Hacker",
-      "color": "00E5FF",
-      "blurb": [
-        "He breaks things on purpose, before the world gets the",
-        "chance — if he says a weakness is real, he has already",
-        "proved it, and drafted the first fix."
-      ],
-      "models_lead": "His models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "he starts with it on a specific ask, and it makes the second pass over his work"
-        },
-        {
-          "name": "Qwen2.5-Coder-14B Abliterated",
-          "size": "9.0 GB",
-          "tier": "pair",
-          "note": "his standing seat model, served through Sarah's server"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung every seat starts from"
-        }
-      ],
-      "note": null
-    },
-    {
-      "name": "Kevin",
-      "role": "Operator",
-      "color": "76FF03",
-      "blurb": [
-        "He watches every program on the machine, restarts what",
-        "falls, and holds the blueprint the whole estate can be",
-        "rebuilt from."
-      ],
-      "models_lead": "His models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "his escalation rung, called in when a task needs it"
-        },
-        {
-          "name": "Huihui Qwen3-4B Abliterated",
-          "size": "2.5 GB",
-          "tier": "pair",
-          "note": "his standing seat model — one server of the pair, shared with Maya"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung every seat starts from"
-        }
-      ],
-      "note": null
-    },
-    {
-      "name": "Maya",
-      "role": "Receptionist",
-      "color": "FF9F1C",
-      "blurb": [
-        "The media lead. Voice, pictures, and video are hers —",
-        "every rendering runs under her hand."
-      ],
-      "models_lead": "Her models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "her escalation rung, called in when a task needs it"
-        },
-        {
-          "name": "Huihui Qwen3-4B Abliterated",
-          "size": "2.5 GB",
-          "tier": "pair",
-          "note": "her standing seat model — her server is one of the pair, shared with Kevin"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung every seat starts from"
-        }
-      ],
-      "note": null
-    },
-    {
-      "name": "Iris",
-      "role": "Observer",
-      "color": "C77DFF",
-      "blurb": [
-        "She watches the screen through a vision model and reports",
-        "exactly what she sees — if she did not see it, she says so."
-      ],
-      "models_lead": "Her models, largest first:",
-      "models": [
-        {
-          "name": "Muse Glimmer 30B Abliterated",
-          "size": "15.8 GB",
-          "tier": "alone",
-          "note": "her escalation rung, called in when a task needs it"
-        },
-        {
-          "name": "Qwen2.5-VL-7B-Instruct",
-          "size": "4.68 GB plus 0.85 GB projector file",
-          "tier": "pair",
-          "note": "her vision model, loaded for a task while part of the standing set parks"
-        },
-        {
-          "name": "Qwen3-1.7B",
-          "size": null,
-          "tier": "together",
-          "note": "the ladder's floor rung every seat starts from"
-        }
-      ],
-      "note": null
-    }
+   {
+    "name": "Duke",
+    "color": "#FF2A2A"
+   },
+   {
+    "name": "Sarah",
+    "color": "#FFEA00"
+   },
+   {
+    "name": "Ethan",
+    "color": "#00E5FF"
+   },
+   {
+    "name": "Kevin",
+    "color": "#76FF03"
+   },
+   {
+    "name": "Maya",
+    "color": "#FF9F1C"
+   },
+   {
+    "name": "Iris",
+    "color": "#C77DFF"
+   }
   ]
+ },
+ "crew": [
+  {
+   "name": "Duke",
+   "role": "Manager",
+   "color": "FF2A2A",
+   "blurb": [
+    "He plans the work, hands it to the right seat, and checks",
+    "every result himself before it counts."
+   ],
+   "models_lead": "His models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "called in only when a task needs it"
+    },
+    {
+     "name": "HERETIC E4B Q8_0",
+     "size": "8 GB",
+     "tier": "pair",
+     "note": "his first seat engine, restored to his roster by Solomon's word"
+    },
+    {
+     "name": "Qwen3-4B-Thinking-2507",
+     "size": "2.5 GB",
+     "tier": "together",
+     "note": "his everyday model — the small one he answers with first, loaded beside the other models"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung — his fallback; the same model on the computer and on Solomon's phone (the Pixel 8 Pro, Wolf), sized to run on the phone"
+    }
+   ],
+   "note": "He can also respond through Muse Wonder in the cloud — 2T in Memory — one of the models he answers with, never his standing model, and never loaded on the machine."
+  },
+  {
+   "name": "Sarah",
+   "role": "Programmer",
+   "color": "FFEA00",
+   "blurb": [
+    "She writes the final code the crew ships, and signs it —",
+    "her keyed signature rides on her work, so anything she has",
+    "sealed is provably hers and untouched."
+   ],
+   "models_lead": "Her models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "she starts with it on a specific ask, and it makes the second pass over her code"
+    },
+    {
+     "name": "Qwen2.5-Coder-14B Abliterated",
+     "size": "9.0 GB",
+     "tier": "pair",
+     "note": "her standing seat model — the first pass on code"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung every seat starts from"
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "Ethan",
+   "role": "Hacker",
+   "color": "00E5FF",
+   "blurb": [
+    "He breaks things on purpose, before the world gets the",
+    "chance — if he says a weakness is real, he has already",
+    "proved it, and drafted the first fix."
+   ],
+   "models_lead": "His models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "he starts with it on a specific ask, and it makes the second pass over his work"
+    },
+    {
+     "name": "Qwen2.5-Coder-14B Abliterated",
+     "size": "9.0 GB",
+     "tier": "pair",
+     "note": "his standing seat model, served through Sarah's server"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung every seat starts from"
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "Kevin",
+   "role": "Operator",
+   "color": "76FF03",
+   "blurb": [
+    "He watches every program on the machine, restarts what",
+    "falls, and holds the blueprint the whole estate can be",
+    "rebuilt from."
+   ],
+   "models_lead": "His models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "his escalation rung, called in when a task needs it"
+    },
+    {
+     "name": "Huihui Qwen3-4B Abliterated",
+     "size": "2.5 GB",
+     "tier": "pair",
+     "note": "his standing seat model — one server of the pair, shared with Maya"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung every seat starts from"
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "Maya",
+   "role": "Receptionist",
+   "color": "FF9F1C",
+   "blurb": [
+    "The media lead. Voice, pictures, and video are hers —",
+    "every rendering runs under her hand."
+   ],
+   "models_lead": "Her models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "her escalation rung, called in when a task needs it"
+    },
+    {
+     "name": "Huihui Qwen3-4B Abliterated",
+     "size": "2.5 GB",
+     "tier": "pair",
+     "note": "her standing seat model — her server is one of the pair, shared with Kevin"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung every seat starts from"
+    }
+   ],
+   "note": null
+  },
+  {
+   "name": "Iris",
+   "role": "Observer",
+   "color": "C77DFF",
+   "blurb": [
+    "She watches the screen through a vision model and reports",
+    "exactly what she sees — if she did not see it, she says so."
+   ],
+   "models_lead": "Her models, largest first:",
+   "models": [
+    {
+     "name": "Muse Glimmer 30B Abliterated",
+     "size": "15.8 GB",
+     "tier": "alone",
+     "note": "her escalation rung, called in when a task needs it"
+    },
+    {
+     "name": "Qwen2.5-VL-7B-Instruct",
+     "size": "4.68 GB plus 0.85 GB projector file",
+     "tier": "pair",
+     "note": "her vision model, loaded for a task while part of the standing set parks"
+    },
+    {
+     "name": "Qwen3-1.7B",
+     "size": null,
+     "tier": "together",
+     "note": "the ladder's floor rung every seat starts from"
+    }
+   ],
+   "note": null
+  }
+ ]
 }
