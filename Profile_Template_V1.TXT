@@ -1,0 +1,296 @@
+<p align="center">
+  <img src="logo.jpg" width="150" alt="DirectDesk logo">
+</p>
+
+# Glen Modlin 
+
+![DirectDesk at a glance](board.svg)
+
+**Programmer.** A lifelong background in technology, and a
+one-man builder: everything described on this page was designed
+and built by me.
+
+[![Sponsors](https://img.shields.io/badge/Sponsors-Support_The_Programming-ea4aaa?logo=githubsponsors)](#sponsor)
+[![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
+[![Repositories](https://img.shields.io/badge/Repositories-{{repositories_total}}_Total-0197A6?labelColor=102331)](#the-whole-estate)
+[![Saves](https://img.shields.io/badge/Saves-{{saves_total}}_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
+[![Independence](https://img.shields.io/badge/Independence-{{independence_count}}_Of_{{independence_of}}-76FF03?labelColor=102331)](#ra)
+
+---
+
+> **The short version.** I build **Ra** — a crew of AI agents
+> that lives on my own computer, writes and runs its own
+> programs, and does its work with no cloud in the loop. It is
+> two places: **Ra.APK** on my phone, and **Ra.EXE**
+> on my laptop. **Ra independence: {{independence_count}}% — {{independence_count}} of {{independence_of}}
+> hard steps proven, the rest in open work.**
+> **Problems found and fixed: {{problems_fixed}}.** Sponsorship funds the programming — the tiers
+> are under [Sponsor](#sponsor), below.
+>
+> Behind this page stands the whole estate, counted on
+> {{estate_counted_date}}: **{{repositories_total}} repositories — {{repositories_public}} public and {{repositories_private}}
+> private — and {{saves_total:,}} saves (commits) across my own {{own_projects}}
+> projects.** Every project is listed under
+> [The whole estate](#the-whole-estate), below.
+>
+> **Featured project: the 3D Model Editor** — my open-source
+> model editor and rigging tool, at Version {{featured.version}} with
+> the next version {{featured.next}} — is featured right below.
+
+*The fix count is exact, from GitHub's own totals on
+{{estate_counted_date}}: {{issues_closed}} issues closed as completed plus {{prs_merged}} pull
+requests merged across this account — every one a fault
+found, a fix shipped through review, or a work item closed
+out. Nothing estimated, nothing rounded. Behind it stands a
+written fault register: {{faults_logged}} faults logged since {{faults_since_date:wrap}}, each one riding until it is closed.*
+
+---
+
+## Status — {{status_date}}
+
+{{status_bullets}}
+
+---
+
+## Featured project: the 3D Model Editor
+
+![3D Model Editor](https://img.shields.io/badge/3D_Model_Editor-Featured_Project-0197A6?labelColor=102331)
+
+**[3D Model Editor](https://github.com/d9rectdesk/3D_Model_Editor)** — a 3D model editor and rigging tool that runs entirely in a web browser as a single page. Open a model file, place and name its rig points, face their forward arrows, sculpt and paint the model, test the movement joint by joint, and save the rig. It also builds a paper doll by itself from a character's front, back, and side pictures: cutouts, parts, the rigged model file, and a walk page, all in one pick.
+
+The Model Editor is open source under the MIT License — anyone may use, copy, modify, and share it, including for commercial purposes, as long as the copyright notice stays with it.
+
+**Version {{featured.version}} shipped in {{featured.shipped}}** and stands as the current sealed release. **The next version is {{featured.next}} now** — it carries the editor's AI-drive work: the same document, selection, and feature tree driven by hand or by the assistant, every change in one undo stack. The project holds {{project.3D_Model_Editor.saves}} saves so far, last active {{project.3D_Model_Editor.last_active}}.
+
+---
+
+## Sponsor
+
+![Sponsor](https://img.shields.io/badge/Sponsor-Fund_The_Programming-ea4aaa?labelColor=102331)
+
+- **Individual - $5/month** - backer badge on the profile, and
+  the monthly sponsor newsletter.
+- **Supporter - $25/month** - priority Q&A, and a private
+  sponsor channel role.
+- **Builder - $75/month** - early access to pre-release builds,
+  and a vote on the next feature priorities.
+- **Silver Org - $250/month** - company logo on the repository
+  README and the documentation sidebar.
+- **Corporate - $1,000/month** - named deliverables agreed per
+  quarter, invoiced billing, and a quarterly report.
+
+[![Become a sponsor](https://img.shields.io/badge/Sponsor_on_GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/d9rectdesk)
+
+> **Status, November 2026:** the GitHub Sponsors profile is
+> submitted and in GitHub's approval queue. The tiers are set,
+> and sponsorship opens the moment it is approved.
+
+Sponsorship funds the programming itself: development time on
+Ra, its tool fleet, and its phone and laptop companions —
+plus the test hardware that keeps every release verified
+before it ships. It is support for the work; it buys no
+service and promises no product.
+
+One-time sponsorships at the Supporter level, and custom
+amounts, are on. Donations are not tax-deductible; sponsorship
+is self-employment income to the developer, and corporate
+sponsors can be invoiced through GitHub Sponsors.
+
+![DirectDesk backers](sponsors.svg)
+
+*The backer grid regenerates daily from GitHub Sponsors data.
+It starts empty while the profile is in the approval queue —
+it fills in on its own as backers arrive.*
+
+---
+
+## About the programmer
+
+My background is technology end to end: technical support,
+cybersecurity, and computer maintenance, hardware and
+software, across my whole working life.
+
+Today I work as a designer and builder of AI systems. The
+estate described here — the crew, its laws, its memory, its
+tools, its phone and laptop companions — is my design and my
+code, maintained by one person to a hard standard: every
+change passes a review gate before it ships, every claim is
+proven by an instrument reading, and nothing is called done
+on anyone's say-so.
+---
+
+## The logo, and DirectDesk
+
+The picture at the top is DirectDesk's logo - mine. A gear for the tools and the trade, a screen for the systems, and a telephone handset for the calls, inside one ring: the whole business in one mark.
+
+DirectDesk is my business in Columbus, Georgia - the work the programming grew out of, and the work it still serves. It offers four services:
+
+- **AI Phone Agent** - an AI receptionist that answers a business's calls around the clock, books appointments, and takes messages.
+- **Website Chat Agent** - a chat agent on the business's own website that answers visitors and captures leads.
+- **Website Management** - business websites kept updated, monitored, and secure.
+- **On-Call Tech Support** - local computer and technology help, by the hour.
+
+This page stays pointed at the programming, because that is what sponsorship funds: the builder, and the systems he builds. DirectDesk is where those systems earn their keep.
+
+---
+
+## Ra
+
+Ra is my AI system: six AI people on one local machine,
+running local models, working as a crew.
+
+- ![Duke - Manager](https://img.shields.io/badge/Duke-Manager-FF2A2A?labelColor=102331) ![Muse Wonder](https://img.shields.io/badge/Muse_Wonder-FF2A2A?labelColor=102331)
+  **Duke.** The manager. Size: 2T in Memory.
+  He plans the work, hands it to the right seat, and checks
+  every result himself before it counts.
+- ![Sarah - Programmer](https://img.shields.io/badge/Sarah-Programmer-FFEA00?labelColor=102331) ![Qwen2.5-Coder-14B](https://img.shields.io/badge/Qwen2.5--Coder--14B-FFEA00?labelColor=102331)
+  **Sarah.** The programmer. Size: 9.0 GB in memory.
+  She writes the final code the crew ships, and signs it —
+  her keyed signature rides on her work, so anything she has
+  sealed is provably hers and untouched.
+- ![Ethan - Hacker](https://img.shields.io/badge/Ethan-Hacker-00E5FF?labelColor=102331) ![Qwen2.5-Coder-14B](https://img.shields.io/badge/Qwen2.5--Coder--14B-00E5FF?labelColor=102331)
+  **Ethan.** The hacker. Size: 9.0 GB in memory.
+  He breaks things on purpose, before the world gets the
+  chance — if he says a weakness is real, he has already
+  proved it, and drafted the first fix.
+- ![Kevin - Operator](https://img.shields.io/badge/Kevin-Operator-76FF03?labelColor=102331) ![Huihui Qwen3-4B-Instruct-2507](https://img.shields.io/badge/Huihui_Qwen3--4B--Instruct--2507-76FF03?labelColor=102331)
+  **Kevin.** The operator. Size: 2.5 GB in memory.
+  He watches every program on the machine, restarts what
+  falls, and holds the blueprint the whole estate can be
+  rebuilt from.
+- ![Maya - Receptionist](https://img.shields.io/badge/Maya-Receptionist-FF9F1C?labelColor=102331) ![Huihui Qwen3-4B-Instruct-2507](https://img.shields.io/badge/Huihui_Qwen3--4B--Instruct--2507-FF9F1C?labelColor=102331)
+  **Maya.** The receptionist. Size: 2.5 GB in memory.
+  The media lead. Voice, pictures, and video are hers —
+  every rendering runs under her hand.
+- ![Iris - Observer](https://img.shields.io/badge/Iris-Observer-C77DFF?labelColor=102331) ![Qwen2.5-VL-7B-Instruct](https://img.shields.io/badge/Qwen2.5--VL--7B--Instruct-C77DFF?labelColor=102331)
+  **Iris.** The observer. Size: 4.68 GB plus 0.85 GB projector file in memory.
+  She watches the screen through a vision model and reports
+  exactly what she sees — if she did not see it, she says so.
+
+The crew shares one living memory, works from a single job
+queue, and writes its own programs under the same review gate
+I hold my own code to. What it is doing at any moment is
+visible at a glance: one window, one pane per person, each in
+its owner's color, thinking shown as falling code while a
+seat works.
+
+---
+
+## One chain: phone and laptop
+
+- **Ra.APK** is the crew in my pocket. The app runs
+  its own model on the phone, works mostly offline, and when
+  my laptop is in reach it hands the heavy work to Ra.EXE
+  and brings the results back.
+- **Ra.EXE** is Ra on my laptop: the crew, the models,
+  the tools, the memory — the heavy work happens there. I
+  talk to the crew, watch the work as it happens, and run
+  the machine from the same window.
+
+One system, two places, and neither end ever leaves my own
+hardware.
+
+*One more build stays under wraps: a science application, in
+development. Details when it is ready — not before.*
+
+---
+
+## The whole estate
+
+![The whole estate](https://img.shields.io/badge/The_Whole_Estate-Counted_{{estate_counted_date:badge}}-0197A6?labelColor=102331)
+
+Everything I have built, counted from GitHub's own records
+on {{estate_counted_date}} — the private projects included,
+because the work is the boast, public or not:
+
+- ![Repositories](https://img.shields.io/badge/Repositories-{{repositories_total}}-0197A6?labelColor=102331)
+  **{{repositories_total}} repositories** — {{repositories_public}} public, {{repositories_private}} private.
+- ![Saves](https://img.shields.io/badge/Saves-{{saves_total}}-2E9E4F?labelColor=102331)
+  **{{saves_total:,}} saves** — commits across my own {{own_projects}} projects.
+- ![Issues closed](https://img.shields.io/badge/Issues_Closed-{{issues_closed}}-FF9F1C?labelColor=102331)
+  **{{issues_closed}} issues closed**, and
+  ![Pull requests merged](https://img.shields.io/badge/Pull_Requests_Merged-{{prs_merged}}-C77DFF?labelColor=102331)
+  **{{prs_merged}} pull requests merged** — the found-and-fixed record.
+- **{{issues_open}} issues stand open** in active work.
+- Counted together with the two public forks below, the
+  account holds {{account_commits_total:,}} commits; the forks carry their
+  upstream projects' histories, so my own number is the
+  {{saves_total:,}} above.
+
+Every project, one line each — what it is, and what it does:
+
+### Ra system
+
+![Ra system](https://img.shields.io/badge/Ra_system-0197A6?labelColor=102331)
+
+{{projects.Ra system}}
+
+### Memory
+
+![Memory](https://img.shields.io/badge/Memory-C77DFF?labelColor=102331)
+
+{{projects.Memory}}
+
+### DirectDesk business
+
+![DirectDesk business](https://img.shields.io/badge/DirectDesk_business-102331?labelColor=102331)
+
+{{projects.DirectDesk business}}
+
+### Tools and utilities
+
+![Tools and utilities](https://img.shields.io/badge/Tools_and_utilities-2E9E4F?labelColor=102331)
+
+{{projects.Tools and utilities}}
+
+### Other builds
+
+![Other builds](https://img.shields.io/badge/Other_builds-FF9F1C?labelColor=102331)
+
+{{projects.Other builds}}
+
+### Public forks
+
+![Public forks](https://img.shields.io/badge/Public_forks-5A6B73?labelColor=102331)
+
+{{projects.Public forks}}
+
+---
+
+## The tools that keep it alive
+
+- **Open Ra** — one command brings the whole crew up, face
+  first, proven by a census — not assumed.
+- **Persona Windows** — the crew's one window: every pane on
+  one screen, each in its owner's color.
+- **Queue Manager** — the bookkeeper: every job recorded,
+  claimed, and closed. Nothing run twice, nothing lost.
+- **Idle Offload** (the Governor) — decides which seat's
+  model holds the graphics card, and parks any model that
+  has no work in hand.
+- **Server Guard** — keeps watch over the model servers and
+  answers for their health.
+- **Duke Beacon** — a regular heartbeat: the machine's state,
+  in plain words.
+- **Tool Dispatcher** — every tool call the crew makes goes
+  through one door, with a receipt for each call.
+- **Health Watch** — a standing watch over the machine
+  itself, with the authority to revive what falls.
+
+Behind them stand the crew's voice and media chain, and a
+toolbox of single-purpose tools, each doing one job.
+
+---
+
+## Request a feature
+
+Have an idea for something new? Open the feature request form and say it in your own words: what you would like, and what it would help with. Every request goes on the list and gets read.
+
+[Request a feature](https://github.com/d9rectdesk/d9rectdesk/issues/new/choose)
+
+---
+
+---
+
+*This page stays general on purpose: the work is real, and
+the details are mine. November 2026.*
