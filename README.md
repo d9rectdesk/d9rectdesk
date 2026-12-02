@@ -13,8 +13,8 @@ and built by me.
 [![Sponsors](https://img.shields.io/badge/Sponsors-Support_The_Programming-ea4aaa?logo=githubsponsors)](#sponsor)
 [![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
 [![Repositories](https://img.shields.io/badge/Repositories-166_Total-0197A6?labelColor=102331)](#the-whole-estate)
-[![Saves](https://img.shields.io/badge/Saves-10045_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
-[![Independence](https://img.shields.io/badge/Independence-76_Of_100-76FF03?labelColor=102331)](#ra)
+[![Saves](https://img.shields.io/badge/Saves-10049_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
+[![Independence](https://img.shields.io/badge/Independence-78_Of_100-76FF03?labelColor=102331)](#ra)
 
 ---
 
@@ -22,14 +22,14 @@ and built by me.
 > that lives on my own computer, writes and runs its own
 > programs, and does its work with no cloud in the loop. It is
 > two places: **Ra.APK** on my phone, and **Ra.EXE**
-> on my laptop. **Ra independence: 76% — 76 of 100
+> on my laptop. **Ra independence: 78% — 78 of 100
 > hard steps proven, the rest in open work.**
 > **Problems found and fixed: 91.** Sponsorship funds the programming — the tiers
 > are under [Sponsor](#sponsor), below.
 >
 > Behind this page stands the whole estate, counted on
 > December 1, 2026: **166 repositories — 4 public and 162
-> private — and 10,045 saves (commits) across my own 164
+> private — and 10,049 saves (commits) across my own 164
 > projects.** Every project is listed under
 > [The whole estate](#the-whole-estate), below.
 >
@@ -241,17 +241,17 @@ because the work is the boast, public or not:
 
 - ![Repositories](https://img.shields.io/badge/Repositories-166-0197A6?labelColor=102331)
   **166 repositories** — 4 public, 162 private.
-- ![Saves](https://img.shields.io/badge/Saves-10045-2E9E4F?labelColor=102331)
-  **10,045 saves** — commits across my own 164 projects.
+- ![Saves](https://img.shields.io/badge/Saves-10049-2E9E4F?labelColor=102331)
+  **10,049 saves** — commits across my own 164 projects.
 - ![Issues closed](https://img.shields.io/badge/Issues_Closed-69-FF9F1C?labelColor=102331)
   **69 issues closed**, and
   ![Pull requests merged](https://img.shields.io/badge/Pull_Requests_Merged-22-C77DFF?labelColor=102331)
   **22 pull requests merged** — the found-and-fixed record.
 - **305 issues stand open** in active work.
 - Counted together with the two public forks below, the
-  account holds 22,663 commits; the forks carry their
+  account holds 22,667 commits; the forks carry their
   upstream projects' histories, so my own number is the
-  10,045 above.
+  10,049 above.
 
 Every project, one line each — what it is, and what it does:
 
@@ -352,7 +352,7 @@ Every project, one line each — what it is, and what it does:
 ![DirectDesk business](https://img.shields.io/badge/DirectDesk_business-102331?labelColor=102331)
 
 - [![DirectDesk_Tools](https://img.shields.io/badge/DirectDesk__Tools-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Tools) — $\color{#FF2A2A}\text{The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from. · Private · 2,501 saves · last active December 1, 2026}$
-- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 132 saves · last active December 1, 2026}$
+- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 136 saves · last active December 1, 2026}$
 - [![Webchat_V2](https://img.shields.io/badge/Webchat__V2-FF2A2A)](https://github.com/d9rectdesk/Webchat_V2) — $\color{#FF2A2A}\text{website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen). · Private · 45 saves · last active October 15, 2026}$
 - [![directdesk-voice](https://img.shields.io/badge/directdesk--voice-FF2A2A)](https://github.com/d9rectdesk/directdesk-voice) — $\color{#FF2A2A}\text{DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use). · Private · 32 saves · last active October 8, 2026}$
 - [![Webchat_V3](https://img.shields.io/badge/Webchat__V3-FF2A2A)](https://github.com/d9rectdesk/Webchat_V3) — $\color{#FF2A2A}\text{clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble. · Private · 29 saves · last active October 15, 2026}$
