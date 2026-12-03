@@ -13,7 +13,7 @@ and built by me.
 [![Sponsors](https://img.shields.io/badge/Sponsors-Support_The_Programming-ea4aaa?logo=githubsponsors)](#sponsor)
 [![Ra](https://img.shields.io/badge/Ra-Live_And_Running-00FF00?labelColor=102331)](#ra)
 [![Repositories](https://img.shields.io/badge/Repositories-166_Total-0197A6?labelColor=102331)](#the-whole-estate)
-[![Saves](https://img.shields.io/badge/Saves-10069_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
+[![Saves](https://img.shields.io/badge/Saves-10074_On_My_Own_Projects-2E9E4F?labelColor=102331)](#the-whole-estate)
 [![Independence](https://img.shields.io/badge/Independence-77_Of_100-76FF03?labelColor=102331)](#ra)
 
 ---
@@ -29,7 +29,7 @@ and built by me.
 >
 > Behind this page stands the whole estate, counted on
 > December 2, 2026: **166 repositories — 4 public and 162
-> private — and 10,069 saves (commits) across my own 164
+> private — and 10,074 saves (commits) across my own 164
 > projects.** Every project is listed under
 > [The whole estate](#the-whole-estate), below.
 >
@@ -47,13 +47,14 @@ written fault register: 89 faults logged since October 21,
 
 ---
 
-## Status — December 2, 2026
+## The long-running goals
 
+- **DirectDesk** — the business this programming serves: its website is live at directdesk.net, with its chat agent on it, and the goal stands: ten clients at $299 a month.
+- **Puppy, fully independent** — Ra runs on my own machines, with no cloud in the loop; the standing work is proving every hard step of that independence, and the count stands at the top of this page.
+- **The cluster** — the laptop, the phone, and every machine that joins them, working as one system and sharing the work.
 - **Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.
-- **The DirectDesk website's current build stands ready** — a full responsive pass, proven on phone, tablet, and desktop widths; the site itself is live at directdesk.net. DirectDesk's goal: ten clients at $299 a month.
 - **The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; they are pulled in at highest priority with automatic rollback if any check cannot pass.
 - **The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.
-- The laptop that runs Ra is back on — it returned on November 29, and the staged updates apply through the standing machinery.
 
 ---
 
@@ -86,7 +87,7 @@ The Model Editor is open source under the MIT License — anyone may use, copy, 
 
 [![Become a sponsor](https://img.shields.io/badge/Sponsor_on_GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/d9rectdesk)
 
-> **Status, November 2026:** the GitHub Sponsors profile is
+> **Sponsors:** the GitHub Sponsors profile is
 > submitted and in GitHub's approval queue. The tiers are set,
 > and sponsorship opens the moment it is approved.
 
@@ -241,17 +242,17 @@ because the work is the boast, public or not:
 
 - ![Repositories](https://img.shields.io/badge/Repositories-166-0197A6?labelColor=102331)
   **166 repositories** — 4 public, 162 private.
-- ![Saves](https://img.shields.io/badge/Saves-10069-2E9E4F?labelColor=102331)
-  **10,069 saves** — commits across my own 164 projects.
+- ![Saves](https://img.shields.io/badge/Saves-10074-2E9E4F?labelColor=102331)
+  **10,074 saves** — commits across my own 164 projects.
 - ![Issues closed](https://img.shields.io/badge/Issues_Closed-69-FF9F1C?labelColor=102331)
   **69 issues closed**, and
   ![Pull requests merged](https://img.shields.io/badge/Pull_Requests_Merged-22-C77DFF?labelColor=102331)
   **22 pull requests merged** — the found-and-fixed record.
 - **305 issues stand open** in active work.
 - Counted together with the two public forks below, the
-  account holds 22,687 commits; the forks carry their
+  account holds 22,692 commits; the forks carry their
   upstream projects' histories, so my own number is the
-  10,069 above.
+  10,074 above.
 
 Every project, one line each — what it is, and what it does:
 
@@ -352,7 +353,7 @@ Every project, one line each — what it is, and what it does:
 ![DirectDesk business](https://img.shields.io/badge/DirectDesk_business-102331?labelColor=102331)
 
 - [![DirectDesk_Tools](https://img.shields.io/badge/DirectDesk__Tools-FF2A2A)](https://github.com/d9rectdesk/DirectDesk_Tools) — $\color{#FF2A2A}\text{The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from. · Private · 2,503 saves · last active December 2, 2026}$
-- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 140 saves · last active December 2, 2026}$
+- [![d9rectdesk](https://img.shields.io/badge/d9rectdesk-FF2A2A)](https://github.com/d9rectdesk/d9rectdesk) — $\color{#FF2A2A}\text{This public profile page, its self-updating board, and its sponsor setup. · Public · 145 saves · last active December 2, 2026}$
 - [![Webchat_V2](https://img.shields.io/badge/Webchat__V2-FF2A2A)](https://github.com/d9rectdesk/Webchat_V2) — $\color{#FF2A2A}\text{website-effects styling, resizable chat panel, Enter sends / Shift+Enter newline (V1 frozen). · Private · 45 saves · last active October 15, 2026}$
 - [![directdesk-voice](https://img.shields.io/badge/directdesk--voice-FF2A2A)](https://github.com/d9rectdesk/directdesk-voice) — $\color{#FF2A2A}\text{DirectDesk Voice Assistant — Nano-powered default assistant for Android (personal use). · Private · 32 saves · last active October 8, 2026}$
 - [![Webchat_V3](https://img.shields.io/badge/Webchat__V3-FF2A2A)](https://github.com/d9rectdesk/Webchat_V3) — $\color{#FF2A2A}\text{clean-start fork of frozen V2 - spell-suggest , quiet console, full prompt cap fix, site-CSS alignment + BubbleWobble. · Private · 29 saves · last active October 15, 2026}$
@@ -489,4 +490,4 @@ Have an idea for something new? Open the feature request form and say it in your
 ---
 
 *This page stays general on purpose: the work is real, and
-the details are mine. November 2026.*
+the details are mine.*
