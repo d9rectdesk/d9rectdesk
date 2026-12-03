@@ -8,22 +8,22 @@
  "repositories_public": 4,
  "repositories_private": 162,
  "own_projects": 164,
- "saves_total": 10069,
+ "saves_total": 10074,
  "issues_closed": 69,
  "prs_merged": 22,
  "problems_fixed": 91,
  "faults_logged": 89,
  "faults_since_date": "October 21, 2026",
  "issues_open": 305,
- "account_commits_total": 22687,
+ "account_commits_total": 22692,
  "goal": "ten clients at $299 a month",
- "status_date": "December 2, 2026",
  "status_bullets": [
+  "**DirectDesk** — the business this programming serves: its website is live at directdesk.net, with its chat agent on it, and the goal stands: {{goal}}.",
+  "**Puppy, fully independent** — Ra runs on my own machines, with no cloud in the loop; the standing work is proving every hard step of that independence, and the count stands at the top of this page.",
+  "**The cluster** — the laptop, the phone, and every machine that joins them, working as one system and sharing the work.",
   "**Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.",
-  "**The DirectDesk website's current build stands ready** — a full responsive pass, proven on phone, tablet, and desktop widths; the site itself is live at directdesk.net. DirectDesk's goal: {{goal}}.",
   "**The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; they are pulled in at highest priority with automatic rollback if any check cannot pass.",
-  "**The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.",
-  "The laptop that runs Ra is back on — it returned on November 29, and the staged updates apply through the standing machinery."
+  "**The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line."
  ],
  "featured": {
   "repo": "3D_Model_Editor",
@@ -882,7 +882,7 @@
      "color": "FF2A2A",
      "description": "This public profile page, its self-updating board, and its sponsor setup.",
      "visibility": "Public",
-     "saves": 140,
+     "saves": 145,
      "last_active": "December 2, 2026"
     },
     {
