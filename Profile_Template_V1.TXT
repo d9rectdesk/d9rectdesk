@@ -46,7 +46,7 @@ written fault register: {{faults_logged}} faults logged since {{faults_since_dat
 
 ---
 
-## Status — {{status_date}}
+## The long-running goals
 
 {{status_bullets}}
 
@@ -81,7 +81,7 @@ The Model Editor is open source under the MIT License — anyone may use, copy, 
 
 [![Become a sponsor](https://img.shields.io/badge/Sponsor_on_GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/d9rectdesk)
 
-> **Status, November 2026:** the GitHub Sponsors profile is
+> **Sponsors:** the GitHub Sponsors profile is
 > submitted and in GitHub's approval queue. The tiers are set,
 > and sponsorship opens the moment it is approved.
 
@@ -272,4 +272,4 @@ Have an idea for something new? Open the feature request form and say it in your
 ---
 
 *This page stays general on purpose: the work is real, and
-the details are mine. November 2026.*
+the details are mine.*
