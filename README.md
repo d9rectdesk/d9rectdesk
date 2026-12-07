@@ -51,7 +51,7 @@ written fault register: 89 faults logged since October 21,
 
 - **DirectDesk** — the business this programming serves: its website is live at directdesk.net, with its chat agent on it, and the goal stands: ten clients at $299 a month.
 - **Puppy, fully independent** — Ra runs on my own machines, with no cloud in the loop; the standing work is proving every hard step of that independence, and the count stands at the top of this page.
-- **The cluster** — the laptop, the phone, and every machine that joins them, working as one system and sharing the work.
+- **The cluster** — the laptop, the phone, and every machine that joins them, working as one system and sharing the work. Its code now stands in its own private repository, DirectDesk Cluster, with the cluster code staged there, and GitHub Actions being added as an accelerator — speed only, never a dependency.
 - **Ra opens into Classic** — the crew's six panes in one window — live and proven on the laptop.
 - **The update machinery is built and proven** — updates are packaged, checksum-verified, and staged; they are pulled in at highest priority with automatic rollback if any check cannot pass.
 - **The estate demand machinery is built** — a registry of every application, a caller that starts what is needed and waits for it to be ready, and a wiring census that files a fix item for anything out of line.
