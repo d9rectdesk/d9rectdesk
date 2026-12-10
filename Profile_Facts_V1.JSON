@@ -2,20 +2,20 @@
  "version": 1,
  "independence_count": 77,
  "independence_of": 100,
- "estate_counted_date": "December 9, 2026",
+ "estate_counted_date": "December 10, 2026",
  "fix_count_date": "November 17, 2026",
- "repositories_total": 169,
+ "repositories_total": 185,
  "repositories_public": 4,
- "repositories_private": 165,
- "own_projects": 167,
- "saves_total": 10303,
+ "repositories_private": 181,
+ "own_projects": 183,
+ "saves_total": 10563,
  "issues_closed": 69,
  "prs_merged": 22,
  "problems_fixed": 91,
  "faults_logged": 89,
  "faults_since_date": "October 21, 2026",
- "issues_open": 444,
- "account_commits_total": 22921,
+ "issues_open": 445,
+ "account_commits_total": 23181,
  "goal": "ten clients at $299 a month",
  "status_bullets": [
   "**DirectDesk** — the business this programming serves: its website is live at directdesk.net, with its chat agent on it, and the goal stands: {{goal}}.",
@@ -72,8 +72,8 @@
      "color": "FF2A2A",
      "description": "The crew's windows: one window per persona, tiled in the two-column grid, each showing its persona's live feed under the matrix rain - symbols and capitals, bold and…",
      "visibility": "Private",
-     "saves": 43,
-     "last_active": "November 10, 2026"
+     "saves": 49,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Queue_Manager",
@@ -82,8 +82,8 @@
      "color": "76FF03",
      "description": "The bookkeeper of the Ra work queue.",
      "visibility": "Private",
-     "saves": 52,
-     "last_active": "December 9, 2026"
+     "saves": 55,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Duke_Beacon",
@@ -112,8 +112,8 @@
      "color": "76FF03",
      "description": "The program that carries out commands on the laptop.",
      "visibility": "Private",
-     "saves": 44,
-     "last_active": "December 9, 2026"
+     "saves": 55,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Contract_Build_Pipeline",
@@ -142,8 +142,8 @@
      "color": "76FF03",
      "description": "Server Guard Version 2 - never-blocking model server guard: health + graphics-card residency + real generation probe.",
      "visibility": "Private",
-     "saves": 18,
-     "last_active": "November 10, 2026"
+     "saves": 21,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Close_Ra",
@@ -192,8 +192,8 @@
      "color": "FFEA00",
      "description": "PC Operator Version 1 - Sarah's priority command operator for the laptop (priority queue, preemption, sentinels, WHY records).",
      "visibility": "Private",
-     "saves": 10,
-     "last_active": "November 4, 2026"
+     "saves": 16,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Standing_Loop_Watch",
@@ -202,8 +202,8 @@
      "color": "76FF03",
      "description": "The watcher that keeps the Order Intake program alive, so orders from the builder are never missed.",
      "visibility": "Private",
-     "saves": 24,
-     "last_active": "December 9, 2026"
+     "saves": 25,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Sweep_Caller",
@@ -232,8 +232,8 @@
      "color": "76FF03",
      "description": "the laptop's protected command door.",
      "visibility": "Private",
-     "saves": 8,
-     "last_active": "November 10, 2026"
+     "saves": 26,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Crew_Program_Author",
@@ -242,8 +242,8 @@
      "color": "FFEA00",
      "description": "The crew's program-writing pipeline: an order for a new program runs through the crew - Duke breaks it into steps, Ethan drafts the code, Sarah writes the final code…",
      "visibility": "Private",
-     "saves": 29,
-     "last_active": "December 9, 2026"
+     "saves": 30,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Drive_Stall_Watchdog",
@@ -252,8 +252,8 @@
      "color": "76FF03",
      "description": "Drive Stall Watchdog watches the Google Drive sync leg on the PC and, when a stall appears that the first responder cannot clear, runs the recovery, records the…",
      "visibility": "Private",
-     "saves": 8,
-     "last_active": "November 8, 2026"
+     "saves": 18,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Idle_Offload",
@@ -292,8 +292,8 @@
      "color": "FF2A2A",
      "description": "Holds the persona files of the Ra crew - the standing instructions each seat loads before it works.",
      "visibility": "Private",
-     "saves": 7,
-     "last_active": "November 4, 2026"
+     "saves": 16,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Duke_Postbox",
@@ -402,8 +402,8 @@
      "color": "FFEA00",
      "description": "Sarah's keyed signature system for crew-written programs.",
      "visibility": "Private",
-     "saves": 5,
-     "last_active": "November 4, 2026"
+     "saves": 11,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Screen_Watch",
@@ -412,8 +412,8 @@
      "color": "C77DFF",
      "description": "The estate's screen watcher.",
      "visibility": "Private",
-     "saves": 5,
-     "last_active": "November 10, 2026"
+     "saves": 12,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Degenerate_Output_Guard",
@@ -632,8 +632,8 @@
      "color": "FF2A2A",
      "description": "The repair tool for a jammed postbox.",
      "visibility": "Private",
-     "saves": 3,
-     "last_active": "November 4, 2026"
+     "saves": 10,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Queue_Bridge_Keeper",
@@ -642,8 +642,8 @@
      "color": "76FF03",
      "description": "The ferry between the synced queue inbox and the Queue Manager's own home on the laptop.",
      "visibility": "Private",
-     "saves": 3,
-     "last_active": "November 4, 2026"
+     "saves": 9,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Queue_File_Job",
@@ -652,8 +652,8 @@
      "color": "76FF03",
      "description": "The small tool that files a job into the Ra queue.",
      "visibility": "Private",
-     "saves": 3,
-     "last_active": "November 4, 2026"
+     "saves": 9,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Ra_Self_Check",
@@ -682,8 +682,8 @@
      "color": "76FF03",
      "description": "Gives a second seat its own address onto a shared model server.",
      "visibility": "Private",
-     "saves": 16,
-     "last_active": "December 9, 2026"
+     "saves": 23,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Start_Estate",
@@ -722,8 +722,8 @@
      "color": "FF2A2A",
      "description": "The verdict mathematics of the tunnel estate.",
      "visibility": "Private",
-     "saves": 16,
-     "last_active": "December 9, 2026"
+     "saves": 17,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Watchdog_Supervisor",
@@ -752,8 +752,8 @@
      "color": "FF2A2A",
      "description": "Duke Pen - the paper Duke and Ra the Sun living on the Windows desktop.",
      "visibility": "Private",
-     "saves": 25,
-     "last_active": "December 9, 2026"
+     "saves": 30,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Xubuntu_Cluster_Node",
@@ -762,8 +762,8 @@
      "color": "76FF03",
      "description": "Xubuntu Cluster Node - turns an Xubuntu machine into a compute node that takes jobs over the local network.",
      "visibility": "Private",
-     "saves": 51,
-     "last_active": "December 9, 2026"
+     "saves": 52,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Autostart_Reproof",
@@ -817,8 +817,8 @@
      "color": "FF2A2A",
      "description": "Persona Memory Version 1 - per-persona memory stores for Duke, Ethan, Maya and Sarah (SQLite FTS5 + sqlite-vec, mem0 write gate).",
      "visibility": "Private",
-     "saves": 17,
-     "last_active": "November 10, 2026"
+     "saves": 21,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Memory_Compiler",
@@ -872,8 +872,8 @@
      "color": "FF2A2A",
      "description": "The toolbox behind DirectDesk — My phone-answering business — plus a large ready-made tool collection it was built from.",
      "visibility": "Private",
-     "saves": 2516,
-     "last_active": "December 9, 2026"
+     "saves": 2518,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "d9rectdesk",
@@ -882,8 +882,8 @@
      "color": "FF2A2A",
      "description": "This public profile page, its self-updating board, and its sponsor setup.",
      "visibility": "Public",
-     "saves": 175,
-     "last_active": "December 9, 2026"
+     "saves": 179,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Webchat_V2",
@@ -922,8 +922,8 @@
      "color": "FF2A2A",
      "description": "DirectDesk Webchat Agent — an embeddable website chat that runs a small Gemma model in the visitor's browser and answers from a SQLite database of DirectDesk facts.",
      "visibility": "Private",
-     "saves": 43,
-     "last_active": "December 9, 2026"
+     "saves": 44,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Webchat",
@@ -1012,8 +1012,8 @@
      "color": "FF2A2A",
      "description": "Lets the builder give orders to the crew in his own words.",
      "visibility": "Private",
-     "saves": 23,
-     "last_active": "December 9, 2026"
+     "saves": 24,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Maya_Silence",
@@ -1047,8 +1047,8 @@
      "color": "FFEA00",
      "description": "Sudo Service Version 1 - Sarah-gated admin escalation for the operating set.",
      "visibility": "Private",
-     "saves": 41,
-     "last_active": "December 9, 2026"
+     "saves": 42,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Web_Chat",
@@ -1147,8 +1147,8 @@
      "color": "FF9F1C",
      "description": "The laptop's single voice queue: everything spoken on My PC goes through it in arrival order, nothing talking over anything.",
      "visibility": "Private",
-     "saves": 20,
-     "last_active": "December 9, 2026"
+     "saves": 21,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Payload_Builder",
@@ -1437,8 +1437,8 @@
      "color": "FF2A2A",
      "description": "A QR code generator library in Python (the Nayuki library) carried for the estate's programs, so anything that needs a QR code can make one locally.",
      "visibility": "Private",
-     "saves": 3,
-     "last_active": "November 4, 2026"
+     "saves": 11,
+     "last_active": "December 9, 2026"
     },
     {
      "repo": "Resource_Manager",
@@ -1552,8 +1552,8 @@
      "color": "FF2A2A",
      "description": "A 3D model editor and rigging tool that runs in the browser: place and name rig points, face their forward arrows, sculpt and paint the model, test…",
      "visibility": "Public",
-     "saves": 229,
-     "last_active": "December 9, 2026"
+     "saves": 230,
+     "last_active": "December 10, 2026"
     },
     {
      "repo": "Antigravity_Copilot_CMD",
